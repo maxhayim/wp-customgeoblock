@@ -1,0 +1,9 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/wp-admin/admin.php?page=customgeoblock",
+  "login": true,
+  "steps": [
+    { "step": "setSiteOptions", "options": { "permalink_structure": "/%postname%/", "blogname": "CustomGeoBlock Test Site" } },
+    { "step": "activatePlugin", "pluginPath": "customgeoblock/customgeoblock.php" }
+  ]
+}

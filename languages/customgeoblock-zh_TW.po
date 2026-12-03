@@ -1,0 +1,60 @@
+# CustomGeoBlock visitor-facing strings — zh_TW.
+# NEEDS NATIVE-SPEAKER REVIEW: initial translation by the plugin author's tooling,
+# not yet reviewed by a native speaker. Only visitor-facing strings are included;
+# untranslated admin strings fall back to English.
+msgid ""
+msgstr ""
+"Project-Id-Version: CustomGeoBlock 0.1.0\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: customgeoblock\n"
+"X-Review-Status: needs-native-review\n"
+
+msgid "Access restricted"
+msgstr "存取受限"
+
+msgid "Unavailable in your region"
+msgstr "在您所在的地區無法使用"
+
+msgid "This website is not available to you."
+msgstr "您無法存取本網站。"
+
+msgid "Down for maintenance"
+msgstr "維護中"
+
+msgid "We are performing scheduled maintenance. Please check back soon."
+msgstr "我們正在進行排定的維護，請稍後再來。"
+
+msgid "Continue to website"
+msgstr "繼續前往網站"
+
+msgid "Continue"
+msgstr "繼續"
+
+msgid "Notice"
+msgstr "通知"
+
+msgid "Go"
+msgstr "前往"
+
+msgid "Dismiss"
+msgstr "關閉"
+
+msgid "Original website"
+msgstr "原始網站"
+
+msgid "Choose your language"
+msgstr "選擇語言"
+
+msgid "Choose your region"
+msgstr "選擇地區"
+
+msgid "Contact us"
+msgstr "聯絡我們"
+
+#, php-format
+msgid "Expected back: %s"
+msgstr "預計恢復時間：%s"

@@ -1,0 +1,13 @@
+/vendor/
+/dist/
+/tests/e2e/node_modules/
+/tests/fixtures/*.mmdb
+/tests/fixtures/*.BIN
+/.phpunit.result.cache
+/.phpunit.cache/
+.DS_Store
+*.log
+# Detection databases are never committed (licensing).
+*.mmdb
+*.BIN
+/scripts/branding/node_modules/

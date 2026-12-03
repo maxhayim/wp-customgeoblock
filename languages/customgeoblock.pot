@@ -1,0 +1,4212 @@
+# CustomGeoBlock translations template.
+# Copyright (C) 2026 Max Hayim
+# This file is distributed under the GPL-3.0-or-later license.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: CustomGeoBlock 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/maxhayim/wp-customgeoblock/issues\n"
+"POT-Creation-Date: 2026-12-03 08:34-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"X-Domain: customgeoblock\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: customgeoblock.php:32
+msgid "CustomGeoBlock requires PHP 7.4 or newer. The plugin is inactive."
+msgstr ""
+
+#: includes/Admin/Admin.php:57 includes/Admin/Admin.php:90
+msgid "CustomGeoBlock"
+msgstr ""
+
+#: includes/Admin/Admin.php:57
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Admin/Admin.php:58 includes/Admin/Admin.php:171
+#: includes/Admin/Views.php:241 includes/Admin/Views.php:867
+#: includes/Admin/Views.php:1021 includes/Admin/Views.php:1134
+msgid "Rules"
+msgstr ""
+
+#: includes/Admin/Admin.php:59
+msgid "Custom Pages"
+msgstr ""
+
+#: includes/Admin/Admin.php:60
+msgid "Welcome Pages"
+msgstr ""
+
+#: includes/Admin/Admin.php:61
+msgid "Conditional Maintenance Mode"
+msgstr ""
+
+#: includes/Admin/Admin.php:61
+msgid "Maintenance Mode"
+msgstr ""
+
+#: includes/Admin/Admin.php:62
+msgid "Geographic Restrictions"
+msgstr ""
+
+#: includes/Admin/Admin.php:63
+msgid "IP Access Control"
+msgstr ""
+
+#: includes/Admin/Admin.php:64
+msgid "VPN & Proxy Detection"
+msgstr ""
+
+#: includes/Admin/Admin.php:64
+msgid "VPN, Proxy & Tor Detection"
+msgstr ""
+
+#: includes/Admin/Admin.php:65
+msgid "SEO & Indexing"
+msgstr ""
+
+#: includes/Admin/Admin.php:66
+msgid "Detection Providers"
+msgstr ""
+
+#: includes/Admin/Admin.php:67
+msgid "Visitor Logs"
+msgstr ""
+
+#: includes/Admin/Admin.php:67
+msgid "Visitor Logs & Statistics"
+msgstr ""
+
+#: includes/Admin/Admin.php:68
+msgid "Rule Simulator"
+msgstr ""
+
+#: includes/Admin/Admin.php:69
+msgid "Import / Export"
+msgstr ""
+
+#: includes/Admin/Admin.php:70 includes/Admin/Admin.php:171
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/Admin.php:71
+msgid "System Information"
+msgstr ""
+
+#: includes/Admin/Admin.php:72
+msgid "Help & Documentation"
+msgstr ""
+
+#: includes/Admin/Admin.php:129 includes/Admin/Handlers.php:71
+msgid "You do not have permission to manage CustomGeoBlock."
+msgstr ""
+
+#: includes/Admin/Admin.php:184
+msgid "CUSTOMGEOBLOCK_DISABLE_ENFORCEMENT is set in wp-config.php."
+msgstr ""
+
+#: includes/Admin/Admin.php:185
+msgid "The emergency switch is on (System Information)."
+msgstr ""
+
+#: includes/Admin/Admin.php:186
+msgid "CustomGeoBlock enforcement is OFF."
+msgstr ""
+
+#. translators: %s: link
+#: includes/Admin/Admin.php:204
+#, php-format
+msgid ""
+"Rules use the visitor country, but no geolocation source is available, so "
+"country is always \"unknown\" and those conditions never match. <a "
+"href=\"%s\">Set up a detection provider</a>."
+msgstr ""
+
+#. translators: %s: link
+#: includes/Admin/Admin.php:214
+#, php-format
+msgid ""
+"A page cache was detected. Visitor-dependent pages are sent with \"private, "
+"no-store\", but caches that answer before WordPress runs need configuration. "
+"<a href=\"%s\">Review cache compatibility</a>."
+msgstr ""
+
+#: includes/Admin/Form.php:118 includes/Admin/Views.php:339
+#: includes/Admin/Views.php:389 includes/Admin/Views.php:728
+msgid "Enabled"
+msgstr ""
+
+#: includes/Admin/Form.php:214
+msgid "— Built-in page —"
+msgstr ""
+
+#: includes/Admin/Handlers.php:133
+msgid ""
+"Full IP addresses are personal data in many jurisdictions. Make sure your "
+"privacy policy covers this and keep retention short."
+msgstr ""
+
+#: includes/Admin/Handlers.php:135
+msgid "Settings saved."
+msgstr ""
+
+#: includes/Admin/Handlers.php:149
+msgid ""
+"Restrictions were NOT saved. Add your IP to the exception list, or tick the "
+"confirmation box to save anyway."
+msgstr ""
+
+#: includes/Admin/Handlers.php:153
+msgid "Restrictions saved."
+msgstr ""
+
+#: includes/Admin/Handlers.php:168
+msgid "Entry added."
+msgstr ""
+
+#. translators: 1: added, 2: invalid
+#: includes/Admin/Handlers.php:194
+#, php-format
+msgid "%1$d entries added, %2$d lines invalid."
+msgstr ""
+
+#: includes/Admin/Handlers.php:207
+msgid "Entries deleted."
+msgstr ""
+
+#: includes/Admin/Handlers.php:217
+msgid "List cleared."
+msgstr ""
+
+#: includes/Admin/Handlers.php:243
+msgid ""
+"Upload failed. Check upload_max_filesize / post_max_size, or place the file "
+"in the data directory via SFTP."
+msgstr ""
+
+#: includes/Admin/Handlers.php:247
+msgid "Database installed and validated."
+msgstr ""
+
+#: includes/Admin/Handlers.php:268
+msgid "Nothing is configured for automatic download."
+msgstr ""
+
+#: includes/Admin/Handlers.php:289
+msgid "Update finished."
+msgstr ""
+
+#: includes/Admin/Handlers.php:298
+msgid "Previous database restored."
+msgstr ""
+
+#: includes/Admin/Handlers.php:306
+msgid "Database removed."
+msgstr ""
+
+#: includes/Admin/Handlers.php:323
+msgid "Credentials saved. Stored values are encrypted and never shown again."
+msgstr ""
+
+#: includes/Admin/Handlers.php:335
+msgid "Draft page created. Edit and publish it, then use it in a rule."
+msgstr ""
+
+#: includes/Admin/Handlers.php:345
+msgid "Choose a page."
+msgstr ""
+
+#: includes/Admin/Handlers.php:357
+msgid "Page registered."
+msgstr ""
+
+#: includes/Admin/Handlers.php:365
+msgid "Page removed from the list (the page itself was not deleted)."
+msgstr ""
+
+#: includes/Admin/Handlers.php:380
+msgid "SEO settings saved for this page only."
+msgstr ""
+
+#: includes/Admin/Handlers.php:423
+msgid "Logs deleted."
+msgstr ""
+
+#: includes/Admin/Handlers.php:447
+msgid "The import expired. Upload the file again."
+msgstr ""
+
+#: includes/Admin/Handlers.php:458
+msgid ""
+"Configuration imported. A backup of the previous configuration was saved."
+msgstr ""
+
+#: includes/Admin/Handlers.php:465
+msgid "Choose a JSON file (max 20 MB)."
+msgstr ""
+
+#: includes/Admin/Handlers.php:486
+msgid "Before restore"
+msgstr ""
+
+#: includes/Admin/Handlers.php:488
+msgid "Backup not found."
+msgstr ""
+
+#: includes/Admin/Handlers.php:488
+msgid "Backup restored."
+msgstr ""
+
+#: includes/Admin/Handlers.php:497
+msgid "Enforcement is disabled. Rules are kept but no visitor is affected."
+msgstr ""
+
+#: includes/Admin/Handlers.php:500
+msgid "Enforcement re-enabled."
+msgstr ""
+
+#: includes/Admin/Handlers.php:529
+msgid ""
+"Example added as a disabled rule. Choose its destination, test it in the "
+"simulator, then enable it."
+msgstr ""
+
+#: includes/Admin/Handlers.php:547
+msgid "Rule disabled."
+msgstr ""
+
+#: includes/Admin/Handlers.php:547
+msgid "Rule enabled."
+msgstr ""
+
+#: includes/Admin/Handlers.php:555
+msgid "Rule deleted."
+msgstr ""
+
+#: includes/Admin/Handlers.php:563
+msgid "Rule duplicated (disabled)."
+msgstr ""
+
+#: includes/Admin/Handlers.php:582
+msgid ""
+"Setup saved. No rules are active yet: add one from the example library or "
+"build your own."
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:41
+msgid "CustomGeoBlock: page SEO & purpose"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:61
+msgid ""
+"These settings apply to this page only. The rest of your site keeps its "
+"normal indexing."
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:63
+msgid "This is your homepage or posts page."
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:63
+msgid ""
+"noindex here would remove your main page from search results and is refused "
+"unless you confirm it below."
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:69 includes/Admin/Views.php:424
+#: includes/Admin/Views.php:473
+msgid "Purpose"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:70
+msgid "— Not a CustomGeoBlock page —"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:71
+msgid "Language (BCP 47)"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:72
+msgid "Alternate of page ID"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:74
+msgid "Manage indexing"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:74
+msgid "Override robots settings for this page"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:75
+msgid "Unticked: WordPress and your SEO plugin decide, as usual."
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:77 includes/Admin/Views.php:659
+msgid "Robots"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:84
+msgid "Snippet limits"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:89
+msgid "Sitemaps & hreflang"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:90
+msgid "Sitemap: automatic (excluded when noindex)"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:90
+msgid "Sitemap: exclude"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:90
+msgid "Sitemap: include"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:91
+msgid "hreflang: automatic"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:91
+msgid "hreflang: exclude"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:93
+msgid "Canonical URL"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:93
+msgid "Default (this page’s own URL)"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:94
+msgid "Per search engine"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:98 includes/Admin/PageMetaBox.php:99
+msgid "same as above"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:102
+msgid ""
+"Each engine decides how it honours directives; Baidu does not document X-"
+"Robots-Tag support, so only the meta tag is relied on for Baidu."
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:104
+msgid "Confirm"
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:104
+msgid ""
+"I understand that noindex on this page can remove my site from search "
+"results."
+msgstr ""
+
+#: includes/Admin/PageMetaBox.php:108
+msgid "Output on this page:"
+msgstr ""
+
+#: includes/Admin/Views.php:50
+msgid "Allow access"
+msgstr ""
+
+#: includes/Admin/Views.php:51
+msgid "Block access"
+msgstr ""
+
+#: includes/Admin/Views.php:52
+msgid "Show a custom page (same URL)"
+msgstr ""
+
+#: includes/Admin/Views.php:53
+msgid "Redirect"
+msgstr ""
+
+#: includes/Admin/Views.php:54 includes/Admin/Views.php:931
+#: includes/Pages/CustomPages.php:32
+msgid "Welcome page"
+msgstr ""
+
+#: includes/Admin/Views.php:55
+msgid "Maintenance mode"
+msgstr ""
+
+#: includes/Admin/Views.php:56
+msgid "Notice / popup"
+msgstr ""
+
+#. translators: %s: time difference
+#: includes/Admin/Views.php:99
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/Admin/Views.php:183
+msgid "Global access control. Custom pages. Your rules."
+msgstr ""
+
+#: includes/Admin/Views.php:186
+msgid "Enforcement"
+msgstr ""
+
+#: includes/Admin/Views.php:188
+msgid "No visitor is affected."
+msgstr ""
+
+#: includes/Admin/Views.php:188 includes/Admin/Views.php:501
+msgid "Off"
+msgstr ""
+
+#: includes/Admin/Views.php:190
+msgid "On"
+msgstr ""
+
+#. translators: 1: enabled, 2: total
+#: includes/Admin/Views.php:193
+#, php-format
+msgid "%1$d of %2$d rules enabled"
+msgstr ""
+
+#: includes/Admin/Views.php:195
+msgid "Geographic restrictions:"
+msgstr ""
+
+#: includes/Admin/Views.php:195
+msgid "off"
+msgstr ""
+
+#: includes/Admin/Views.php:196 includes/Admin/Views.php:381
+msgid "Add rule"
+msgstr ""
+
+#: includes/Admin/Views.php:196
+msgid "Test in simulator"
+msgstr ""
+
+#: includes/Admin/Views.php:198
+msgid "Your current visit"
+msgstr ""
+
+#: includes/Admin/Views.php:199 includes/Admin/Views.php:915
+msgid "IP address"
+msgstr ""
+
+#: includes/Admin/Views.php:200 includes/Admin/Views.php:831
+#: includes/Admin/Views.php:841 includes/Admin/Views.php:916
+#: includes/Conditions/ConditionRegistry.php:58
+msgid "Country"
+msgstr ""
+
+#: includes/Admin/Views.php:200 includes/Admin/Views.php:921
+#: includes/Admin/Views.php:982
+msgid "unknown"
+msgstr ""
+
+#: includes/Admin/Views.php:202
+msgid "Browser languages"
+msgstr ""
+
+#: includes/Admin/Views.php:203
+msgid "IP detection diagnostics"
+msgstr ""
+
+#: includes/Admin/Views.php:205
+msgid "Detection"
+msgstr ""
+
+#: includes/Admin/Views.php:215
+msgid ""
+"No country source is available yet: country conditions evaluate as unknown."
+msgstr ""
+
+#: includes/Admin/Views.php:217
+msgid "Detection providers"
+msgstr ""
+
+#: includes/Admin/Views.php:220 includes/Admin/Views.php:955
+#: includes/Admin/Views.php:1067
+msgid "Caching"
+msgstr ""
+
+#: includes/Admin/Views.php:221
+msgid "No page cache detected."
+msgstr ""
+
+#. translators: %s: mode
+#: includes/Admin/Views.php:223
+#, php-format
+msgid "Cache isolation mode: %s"
+msgstr ""
+
+#: includes/Admin/Views.php:228
+msgid "Enabled rules with destination problems:"
+msgstr ""
+
+#: includes/Admin/Views.php:236
+msgid ""
+"Your homepage is set to noindex by CustomGeoBlock. It will drop out of "
+"search results."
+msgstr ""
+
+#: includes/Admin/Views.php:240
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/Admin/Views.php:241 includes/Admin/Views.php:867
+msgid "Actions"
+msgstr ""
+
+#: includes/Admin/Views.php:241 includes/Admin/Views.php:506
+#: includes/Admin/Views.php:867
+msgid "Countries"
+msgstr ""
+
+#: includes/Admin/Views.php:241
+msgid "Languages"
+msgstr ""
+
+#. translators: %s: rule ID
+#: includes/Admin/Views.php:263
+#, php-format
+msgid "Deleted rule (%s)"
+msgstr ""
+
+#: includes/Admin/Views.php:280
+msgid "No data yet."
+msgstr ""
+
+#: includes/Admin/Views.php:297
+msgid "Welcome to CustomGeoBlock"
+msgstr ""
+
+#: includes/Admin/Views.php:298
+msgid ""
+"Nothing is active yet. This short setup only configures detection; it does "
+"not create any rules."
+msgstr ""
+
+#: includes/Admin/Views.php:300
+msgid "How visitors reach this site"
+msgstr ""
+
+#. translators: 1: IP, 2: source
+#: includes/Admin/Views.php:302
+msgid "Detected"
+msgstr ""
+
+#: includes/Admin/Views.php:302
+#, php-format
+msgid "Your IP appears as %1$s (from %2$s)."
+msgstr ""
+
+#: includes/Admin/Views.php:304
+msgid "Cloudflare headers are present on this request."
+msgstr ""
+
+#: includes/Admin/Views.php:306
+msgid ""
+"An X-Forwarded-For header is present: a proxy or load balancer is probably "
+"in front of this site."
+msgstr ""
+
+#: includes/Admin/Views.php:308
+msgid "No proxy headers were seen: visitors probably connect directly."
+msgstr ""
+
+#: includes/Admin/Views.php:311
+msgid "Site is behind Cloudflare"
+msgstr ""
+
+#: includes/Admin/Views.php:311
+msgid ""
+"Trust CF-Connecting-IP and CF-IPCountry, but only when the request really "
+"comes from a Cloudflare IP range."
+msgstr ""
+
+#: includes/Admin/Views.php:312
+msgid ""
+"IP addresses or CIDR ranges of your own load balancers or reverse proxies. "
+"Forwarding headers from anyone else are ignored."
+msgstr ""
+
+#: includes/Admin/Views.php:312
+msgid "Other trusted proxies"
+msgstr ""
+
+#: includes/Admin/Views.php:313
+msgid "Logging & cache"
+msgstr ""
+
+#: includes/Admin/Views.php:314 includes/Admin/Views.php:1071
+msgid "Aggregate statistics"
+msgstr ""
+
+#: includes/Admin/Views.php:314
+msgid "Daily counts per country, language, rule and action. No IP addresses."
+msgstr ""
+
+#: includes/Admin/Views.php:315
+msgid ""
+"Off by default. Logs rule matches only, without IP addresses unless you "
+"change it in Settings."
+msgstr ""
+
+#: includes/Admin/Views.php:315 includes/Admin/Views.php:1072
+msgid "Visitor log"
+msgstr ""
+
+#: includes/Admin/Views.php:316
+msgid "Automatic (recommended)"
+msgstr ""
+
+#: includes/Admin/Views.php:316 includes/Admin/Views.php:1068
+msgid "Cache isolation"
+msgstr ""
+
+#: includes/Admin/Views.php:316
+msgid "Never cache when rules are active"
+msgstr ""
+
+#: includes/Admin/Views.php:316
+msgid "Off (I configure my cache myself)"
+msgstr ""
+
+#: includes/Admin/Views.php:317
+msgid "Geolocation"
+msgstr ""
+
+#: includes/Admin/Views.php:318
+msgid ""
+"Country detection needs Cloudflare’s country header or a local database "
+"(MaxMind GeoLite2 or IP2Location LITE, both free with registration). You can "
+"set this up next under Detection Providers."
+msgstr ""
+
+#: includes/Admin/Views.php:319
+msgid "Save and continue"
+msgstr ""
+
+#: includes/Admin/Views.php:330
+msgid ""
+"Rules run from top to bottom by priority. The first matching rule decides; "
+"notices are added on top without stopping evaluation. Allowlists, blocklists "
+"and geographic restrictions run before rules."
+msgstr ""
+
+#: includes/Admin/Views.php:332
+msgid ""
+"The visual rule builder needs JavaScript. You can still enable, disable, "
+"duplicate and delete rules below, or manage them with WP-CLI and the REST "
+"API."
+msgstr ""
+
+#: includes/Admin/Views.php:333 includes/Admin/Views.php:834
+#: includes/Admin/Views.php:841 includes/Admin/Views.php:987
+msgid "Action"
+msgstr ""
+
+#: includes/Admin/Views.php:333
+msgid "Priority"
+msgstr ""
+
+#: includes/Admin/Views.php:333 includes/Admin/Views.php:382
+#: includes/Admin/Views.php:841 includes/Admin/Views.php:987
+msgid "Rule"
+msgstr ""
+
+#: includes/Admin/Views.php:333 includes/Admin/Views.php:382
+#: includes/Admin/Views.php:605 includes/Admin/Views.php:728
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/Views.php:335
+msgid "No rules yet."
+msgstr ""
+
+#: includes/Admin/Views.php:339 includes/Admin/Views.php:389
+msgid "Disabled"
+msgstr ""
+
+#: includes/Admin/Views.php:341
+msgid "Disable"
+msgstr ""
+
+#: includes/Admin/Views.php:341
+msgid "Enable"
+msgstr ""
+
+#: includes/Admin/Views.php:342
+msgid "Duplicate"
+msgstr ""
+
+#: includes/Admin/Views.php:343
+msgid "Delete"
+msgstr ""
+
+#: includes/Admin/Views.php:343
+msgid "Delete this rule?"
+msgstr ""
+
+#: includes/Admin/Views.php:356
+msgid "Example library"
+msgstr ""
+
+#: includes/Admin/Views.php:357
+msgid ""
+"Examples are added as disabled rules. Pick the destination page, test with "
+"the simulator, then enable."
+msgstr ""
+
+#: includes/Admin/Views.php:363
+msgid "Add as disabled rule"
+msgstr ""
+
+#: includes/Admin/Views.php:382 includes/Admin/Views.php:424
+#: includes/Admin/Views.php:471 includes/Admin/Views.php:659
+msgid "Page"
+msgstr ""
+
+#: includes/Admin/Views.php:384
+msgid "None yet."
+msgstr ""
+
+#: includes/Admin/Views.php:388
+msgid "Built-in"
+msgstr ""
+
+#: includes/Admin/Views.php:399
+msgid ""
+"Welcome pages greet matching visitors once (per session, once ever, every N "
+"days or on every visit) and then let them continue. Three display modes are "
+"available: redirect to the welcome page and return, replace the requested "
+"page’s content at the same URL, or an interstitial with a Continue button."
+msgstr ""
+
+#: includes/Admin/Views.php:400
+msgid ""
+"The visitor’s choice is remembered in a first-party cookie, so the welcome "
+"page is not shown again after they continue. Search engines are never sent "
+"to the welcome page by a welcome rule unless they match its conditions; give "
+"the welcome page noindex under SEO & Indexing."
+msgstr ""
+
+#: includes/Admin/Views.php:409
+msgid ""
+"Conditional maintenance shows a maintenance page only to the visitors and "
+"URLs that match, with HTTP 503 and a Retry-After header so search engines "
+"retry later instead of dropping the page. CustomGeoBlock never adds noindex "
+"to a maintenance response."
+msgstr ""
+
+#: includes/Admin/Views.php:410
+msgid ""
+"Keep maintenance windows short: long-running 503s can eventually affect "
+"rankings."
+msgstr ""
+
+#: includes/Admin/Views.php:410
+msgid ""
+"Logged-in roles in the bypass list (administrators by default) still see the "
+"normal site."
+msgstr ""
+
+#: includes/Admin/Views.php:410
+msgid ""
+"Use a schedule (start / end, with time zone) so maintenance ends "
+"automatically."
+msgstr ""
+
+#: includes/Admin/Views.php:423
+msgid ""
+"Custom pages are ordinary WordPress pages, edited with the block editor or "
+"classic editor. Registering them here records their purpose and language, "
+"and lets you set SEO defaults suited to the purpose."
+msgstr ""
+
+#: includes/Admin/Views.php:424
+msgid "Indexing"
+msgstr ""
+
+#: includes/Admin/Views.php:424 includes/Admin/Views.php:477
+#: includes/Admin/Views.php:831 includes/Admin/Views.php:841
+#: includes/Frontend/SelectorWidget.php:51
+msgid "Language"
+msgstr ""
+
+#: includes/Admin/Views.php:424
+msgid "Used by rules"
+msgstr ""
+
+#: includes/Admin/Views.php:426
+msgid ""
+"No custom pages yet. Create one from a template below or register an "
+"existing page."
+msgstr ""
+
+#: includes/Admin/Views.php:440
+msgid "site default"
+msgstr ""
+
+#: includes/Admin/Views.php:445
+msgid "disabled"
+msgstr ""
+
+#: includes/Admin/Views.php:448
+msgid "Remove from list"
+msgstr ""
+
+#: includes/Admin/Views.php:455
+msgid "Rules with destination problems"
+msgstr ""
+
+#: includes/Admin/Views.php:462
+msgid "Create from a template"
+msgstr ""
+
+#: includes/Admin/Views.php:463
+msgid ""
+"Creates a draft page with starter content you can edit. Welcome, access-"
+"denied, VPN and maintenance templates get noindex, follow and are excluded "
+"from sitemaps (this page only)."
+msgstr ""
+
+#: includes/Admin/Views.php:469
+msgid "Register an existing page"
+msgstr ""
+
+#: includes/Admin/Views.php:478
+msgid "Informational; rules decide who sees the page."
+msgstr ""
+
+#: includes/Admin/Views.php:478
+msgid "Intended countries"
+msgstr ""
+
+#: includes/Admin/Views.php:479
+msgid ""
+"Apply the recommended SEO settings for this purpose (if the page has none "
+"yet)"
+msgstr ""
+
+#: includes/Admin/Views.php:479
+msgid "SEO"
+msgstr ""
+
+#: includes/Admin/Views.php:480
+msgid "Register page"
+msgstr ""
+
+#: includes/Admin/Views.php:491
+msgid ""
+"Site-wide geographic restrictions run before rules. For page-specific "
+"behaviour, use rules instead."
+msgstr ""
+
+#: includes/Admin/Views.php:493
+msgid ""
+"No country source is configured, so every visitor’s country is unknown. Set "
+"\"Unknown location\" carefully."
+msgstr ""
+
+#: includes/Admin/Views.php:499
+msgid "Mode"
+msgstr ""
+
+#: includes/Admin/Views.php:502
+msgid "Allow only the selected locations"
+msgstr ""
+
+#: includes/Admin/Views.php:503
+msgid "Block the selected locations"
+msgstr ""
+
+#: includes/Admin/Views.php:507
+msgid "Continents"
+msgstr ""
+
+#: includes/Admin/Views.php:508
+msgid ""
+"One per line, e.g. US-CA. Needs a City database or a provider that supplies "
+"regions."
+msgstr ""
+
+#: includes/Admin/Views.php:508
+msgid "Regions (ISO 3166-2)"
+msgstr ""
+
+#: includes/Admin/Views.php:509
+msgid "Allow (recommended)"
+msgstr ""
+
+#: includes/Admin/Views.php:509
+msgid "Block"
+msgstr ""
+
+#: includes/Admin/Views.php:509 includes/Admin/Views.php:894
+msgid "Unknown location"
+msgstr ""
+
+#: includes/Admin/Views.php:509
+msgid ""
+"What to do when the location cannot be determined (private networks, missing "
+"database)."
+msgstr ""
+
+#: includes/Admin/Views.php:510
+msgid "Always allowed, e.g. your office. Your current IP:"
+msgstr ""
+
+#: includes/Admin/Views.php:510
+msgid "Exception IPs"
+msgstr ""
+
+#: includes/Admin/Views.php:511
+msgid ""
+"Empty = whole site. One path per line, * wildcards allowed (e.g. /shop/*)."
+msgstr ""
+
+#: includes/Admin/Views.php:511
+msgid "Limit to paths"
+msgstr ""
+
+#: includes/Admin/Views.php:512
+msgid "Active from"
+msgstr ""
+
+#: includes/Admin/Views.php:512
+msgid "Optional, site time zone."
+msgstr ""
+
+#: includes/Admin/Views.php:513
+msgid "Active until"
+msgstr ""
+
+#: includes/Admin/Views.php:514
+msgid "ASN restrictions"
+msgstr ""
+
+#: includes/Admin/Views.php:515
+msgid "Always allow ASNs"
+msgstr ""
+
+#: includes/Admin/Views.php:515
+msgid "e.g. AS15169. Needs an ASN database."
+msgstr ""
+
+#: includes/Admin/Views.php:516
+msgid "Block ASNs"
+msgstr ""
+
+#: includes/Admin/Views.php:517
+msgid "Response"
+msgstr ""
+
+#: includes/Admin/Views.php:518
+msgid "HTTP status"
+msgstr ""
+
+#: includes/Admin/Views.php:519
+msgid "Page to show"
+msgstr ""
+
+#: includes/Admin/Views.php:519
+msgid ""
+"Shown at the requested URL with the status above. Give it noindex under SEO "
+"& Indexing."
+msgstr ""
+
+#: includes/Admin/Views.php:520
+msgid "Built-in page message"
+msgstr ""
+
+#: includes/Admin/Views.php:521
+msgid "Contact link"
+msgstr ""
+
+#: includes/Admin/Views.php:522
+msgid "Lockout check"
+msgstr ""
+
+#: includes/Admin/Views.php:522
+msgid ""
+"Save even if my own front-end visits would be blocked (the dashboard always "
+"stays reachable)."
+msgstr ""
+
+#: includes/Admin/Views.php:524
+msgid "Save restrictions"
+msgstr ""
+
+#: includes/Admin/Views.php:537
+msgid ""
+"The allowlist bypasses every restriction and rule. The blocklist returns 403 "
+"before rules run. Both accept single IPv4/IPv6 addresses, CIDR ranges and "
+"\"start - end\" ranges, with optional expiry."
+msgstr ""
+
+#: includes/Admin/Views.php:539
+msgid "Allowlist"
+msgstr ""
+
+#: includes/Admin/Views.php:539
+msgid "Blocklist"
+msgstr ""
+
+#: includes/Admin/Views.php:543
+msgid "Add entry"
+msgstr ""
+
+#: includes/Admin/Views.php:545
+msgid "IP, CIDR or range"
+msgstr ""
+
+#: includes/Admin/Views.php:546 includes/Admin/Views.php:559
+#: includes/Admin/Views.php:965 includes/Admin/Views.php:1111
+msgid "Note"
+msgstr ""
+
+#: includes/Admin/Views.php:547
+msgid "Expires (optional)"
+msgstr ""
+
+#: includes/Admin/Views.php:548
+msgid "Add"
+msgstr ""
+
+#: includes/Admin/Views.php:549
+msgid "Bulk import"
+msgstr ""
+
+#: includes/Admin/Views.php:551
+msgid "One entry per line; \"spec, note\" and # comments allowed."
+msgstr ""
+
+#: includes/Admin/Views.php:552
+msgid "Or upload a .txt / .csv file"
+msgstr ""
+
+#: includes/Admin/Views.php:553 includes/Admin/Views.php:1025
+msgid "Import"
+msgstr ""
+
+#: includes/Admin/Views.php:554
+msgid "Export this list"
+msgstr ""
+
+#: includes/Admin/Views.php:557
+msgid "Search"
+msgstr ""
+
+#: includes/Admin/Views.php:559
+msgid "Added"
+msgstr ""
+
+#: includes/Admin/Views.php:559
+msgid "Entry"
+msgstr ""
+
+#: includes/Admin/Views.php:559
+msgid "Expires"
+msgstr ""
+
+#: includes/Admin/Views.php:559
+msgid "Select all"
+msgstr ""
+
+#: includes/Admin/Views.php:559 includes/Admin/Views.php:605
+msgid "Source"
+msgstr ""
+
+#: includes/Admin/Views.php:561
+msgid "No entries."
+msgstr ""
+
+#: includes/Admin/Views.php:567
+msgid "Delete selected"
+msgstr ""
+
+#: includes/Admin/Views.php:584
+msgid "Pagination"
+msgstr ""
+
+#. translators: 1: page, 2: pages, 3: total
+#: includes/Admin/Views.php:586
+#, php-format
+msgid "Page %1$d of %2$d (%3$d items)"
+msgstr ""
+
+#: includes/Admin/Views.php:588
+msgid "Previous"
+msgstr ""
+
+#: includes/Admin/Views.php:591
+msgid "Next"
+msgstr ""
+
+#: includes/Admin/Views.php:604
+msgid ""
+"VPN and proxy detection is probabilistic. No source is complete: residential "
+"VPNs, new servers and private proxies are often missed, and shared addresses "
+"can be misclassified. Results are therefore \"detected\", \"suspected\", "
+"\"not detected\" or \"unknown\", and rules can choose how to treat each. "
+"Avoid blocking on suspicion alone."
+msgstr ""
+
+#: includes/Admin/Views.php:605 includes/Admin/Views.php:728
+msgid "Provides"
+msgstr ""
+
+#: includes/Admin/Views.php:608
+msgid "external"
+msgstr ""
+
+#: includes/Admin/Views.php:613
+msgid ""
+"Downloads the official exit-node list from check.torproject.org (no account "
+"needed). Updated with other databases."
+msgstr ""
+
+#: includes/Admin/Views.php:613 includes/Multisite/Network.php:71
+msgid "Tor exit list"
+msgstr ""
+
+#. translators: %d: entries
+#: includes/Admin/Views.php:615
+#, php-format
+msgid "%d Tor exit addresses loaded."
+msgstr ""
+
+#: includes/Admin/Views.php:616
+msgid "MaxMind Anonymous IP"
+msgstr ""
+
+#: includes/Admin/Views.php:616
+msgid ""
+"Used automatically when GeoIP2-Anonymous-IP.mmdb (commercial) is installed."
+msgstr ""
+
+#: includes/Admin/Views.php:617
+msgid "Hosting / datacenter ASNs"
+msgstr ""
+
+#: includes/Admin/Views.php:617
+msgid ""
+"Visitors from these ASNs are classified as datacenter traffic (needs an ASN "
+"database). A starter list of large cloud providers is in the documentation; "
+"review it for your audience."
+msgstr ""
+
+#: includes/Admin/Views.php:618
+msgid "Datacenter ⇒ suspected VPN"
+msgstr ""
+
+#: includes/Admin/Views.php:618
+msgid ""
+"Many commercial VPNs run in datacenters, but so do bots, corporate proxies "
+"and cloud apps."
+msgstr ""
+
+#: includes/Admin/Views.php:619
+msgid ""
+"Mark requests with Via / X-Forwarded-For from untrusted peers as suspected "
+"proxy. Many mobile carriers and corporate networks add these headers."
+msgstr ""
+
+#: includes/Admin/Views.php:619
+msgid "Proxy header heuristic"
+msgstr ""
+
+#: includes/Admin/Views.php:620
+msgid ""
+"HTTPS URLs of plain-text lists (one IP or CIDR per line) that you are "
+"licensed to use."
+msgstr ""
+
+#: includes/Admin/Views.php:620
+msgid "Your own IP lists"
+msgstr ""
+
+#: includes/Admin/Views.php:621
+msgid "Category"
+msgstr ""
+
+#: includes/Admin/Views.php:621
+msgid "Confidence"
+msgstr ""
+
+#: includes/Admin/Views.php:629 includes/Admin/Views.php:921
+msgid "detected"
+msgstr ""
+
+#: includes/Admin/Views.php:629 includes/Admin/Views.php:921
+msgid "suspected"
+msgstr ""
+
+#: includes/Admin/Views.php:632 includes/Admin/Views.php:704
+msgid "Save"
+msgstr ""
+
+#: includes/Admin/Views.php:634
+msgid "Update Tor list now"
+msgstr ""
+
+#: includes/Admin/Views.php:635
+msgid "Update my lists now"
+msgstr ""
+
+#: includes/Admin/Views.php:636
+msgid "Loaded entries"
+msgstr ""
+
+#: includes/Admin/Views.php:651
+msgid ""
+"Search settings here apply to individual pages only. Your homepage and the "
+"rest of your site keep their normal indexing unless you change those pages "
+"explicitly."
+msgstr ""
+
+#: includes/Admin/Views.php:653
+msgid ""
+"Settings → Reading → \"Discourage search engines\" is on. The whole site "
+"asks not to be indexed, regardless of these settings."
+msgstr ""
+
+#: includes/Admin/Views.php:657
+msgid "No SEO plugin detected; WordPress core robots and sitemaps are used."
+msgstr ""
+
+#. translators: %s: plugin list
+#: includes/Admin/Views.php:657
+#, php-format
+msgid ""
+"SEO plugins detected: %s. CustomGeoBlock’s per-page settings take precedence "
+"on managed pages and are passed to their sitemaps and robots output."
+msgstr ""
+
+#: includes/Admin/Views.php:658
+msgid "Pages with managed indexing"
+msgstr ""
+
+#: includes/Admin/Views.php:659
+msgid "Notes"
+msgstr ""
+
+#: includes/Admin/Views.php:659
+msgid "Sitemap"
+msgstr ""
+
+#: includes/Admin/Views.php:661
+msgid ""
+"No pages have managed indexing. Use the CustomGeoBlock box on a page’s edit "
+"screen."
+msgstr ""
+
+#: includes/Admin/Views.php:667
+msgid "This is the homepage!"
+msgstr ""
+
+#: includes/Admin/Views.php:674
+msgid "default"
+msgstr ""
+
+#: includes/Admin/Views.php:674
+msgid "excluded"
+msgstr ""
+
+#: includes/Admin/Views.php:674
+msgid "included"
+msgstr ""
+
+#: includes/Admin/Views.php:677
+msgid "Pages that rules send visitors to, and how search engines see them."
+msgstr ""
+
+#: includes/Admin/Views.php:677
+msgid "Rule destinations"
+msgstr ""
+
+#: includes/Admin/Views.php:686
+msgid "site default (indexable)"
+msgstr ""
+
+#: includes/Admin/Views.php:689
+msgid "(same-URL replacement: the original URL keeps its own indexing)"
+msgstr ""
+
+#: includes/Admin/Views.php:694
+msgid "No rules use a page destination yet."
+msgstr ""
+
+#: includes/Admin/Views.php:698
+msgid "Global SEO behaviour"
+msgstr ""
+
+#: includes/Admin/Views.php:699
+msgid ""
+"Applies to pages managed by CustomGeoBlock (core sitemaps, Yoast, Rank Math, "
+"AIOSEO, SEOPress)."
+msgstr ""
+
+#: includes/Admin/Views.php:699
+msgid "Exclude noindex pages from sitemaps"
+msgstr ""
+
+#: includes/Admin/Views.php:700
+msgid "Exclude noindex pages from hreflang"
+msgstr ""
+
+#: includes/Admin/Views.php:700
+msgid "Removes them from WPML / Polylang alternates."
+msgstr ""
+
+#: includes/Admin/Views.php:701
+msgid ""
+"Only when no multilingual plugin is active. Uses the language and "
+"\"alternate of\" fields of custom pages."
+msgstr ""
+
+#: includes/Admin/Views.php:701
+msgid "Output hreflang for registered language pages"
+msgstr ""
+
+#: includes/Admin/Views.php:702
+msgid "Canonical during same-URL replacement"
+msgstr ""
+
+#: includes/Admin/Views.php:702
+msgid "No canonical"
+msgstr ""
+
+#: includes/Admin/Views.php:702
+msgid "The requested (original) URL"
+msgstr ""
+
+#: includes/Admin/Views.php:705
+msgid "How CustomGeoBlock protects your rankings"
+msgstr ""
+
+#: includes/Admin/Views.php:707
+msgid ""
+"Redirects are 302 by default, so the original URL stays the one search "
+"engines index."
+msgstr ""
+
+#: includes/Admin/Views.php:708
+msgid ""
+"noindex is only ever output on pages you set it on, and never on maintenance "
+"(503) responses."
+msgstr ""
+
+#: includes/Admin/Views.php:709
+msgid ""
+"Same-URL replacement keeps the original page’s canonical and does not carry "
+"the replacement page’s noindex to the original URL."
+msgstr ""
+
+#: includes/Admin/Views.php:710
+msgid ""
+"Visitor-dependent responses are marked private / no-store, so a cache never "
+"serves one country’s page to everyone."
+msgstr ""
+
+#: includes/Admin/Views.php:711
+msgid ""
+"robots.txt, sitemaps, feeds, REST and admin URLs are never redirected or "
+"blocked by rules."
+msgstr ""
+
+#: includes/Admin/Views.php:726
+msgid "Geolocation providers"
+msgstr ""
+
+#: includes/Admin/Views.php:726
+msgid ""
+"Providers are tried in this order; the first one that knows a field wins. "
+"Local providers never send visitor IPs anywhere."
+msgstr ""
+
+#: includes/Admin/Views.php:728
+msgid "Licence"
+msgstr ""
+
+#: includes/Admin/Views.php:728
+msgid "Order"
+msgstr ""
+
+#: includes/Admin/Views.php:728
+msgid "Provider"
+msgstr ""
+
+#: includes/Admin/Views.php:732
+msgid "Move down"
+msgstr ""
+
+#: includes/Admin/Views.php:732
+msgid "Move up"
+msgstr ""
+
+#: includes/Admin/Views.php:733
+msgid "sends IPs to a third party"
+msgstr ""
+
+#: includes/Admin/Views.php:739
+msgid "Automatic updates"
+msgstr ""
+
+#: includes/Admin/Views.php:739
+msgid ""
+"Downloads configured databases and lists with WP-Cron. Failed updates keep "
+"the current version."
+msgstr ""
+
+#: includes/Admin/Views.php:740
+msgid "Daily"
+msgstr ""
+
+#: includes/Admin/Views.php:740
+msgid "Frequency"
+msgstr ""
+
+#: includes/Admin/Views.php:740
+msgid "Monthly"
+msgstr ""
+
+#: includes/Admin/Views.php:740
+msgid "Weekly"
+msgstr ""
+
+#: includes/Admin/Views.php:741
+msgid "Caches results per IP in the object cache. 0 disables."
+msgstr ""
+
+#: includes/Admin/Views.php:741
+msgid "Lookup cache (seconds)"
+msgstr ""
+
+#: includes/Admin/Views.php:742
+msgid "Custom HTTP provider (optional, external)"
+msgstr ""
+
+#: includes/Admin/Views.php:743
+msgid "Endpoint"
+msgstr ""
+
+#: includes/Admin/Views.php:743
+msgid ""
+"HTTPS URL with {ip} and optional {key}, e.g. https://api.example.com/{ip}?"
+"key={key}. Every uncached lookup sends the visitor IP to this service: "
+"disclose it in your privacy policy."
+msgstr ""
+
+#: includes/Admin/Views.php:744
+msgid "Dot path such as country_code or location.country.iso_code."
+msgstr ""
+
+#: includes/Admin/Views.php:744
+msgid "JSON path: country"
+msgstr ""
+
+#: includes/Admin/Views.php:745
+msgid "JSON path: region"
+msgstr ""
+
+#: includes/Admin/Views.php:746
+msgid "JSON path: city"
+msgstr ""
+
+#: includes/Admin/Views.php:747
+msgid "JSON path: ASN"
+msgstr ""
+
+#: includes/Admin/Views.php:748
+msgid "Timeout (seconds)"
+msgstr ""
+
+#: includes/Admin/Views.php:750
+msgid "Save providers"
+msgstr ""
+
+#: includes/Admin/Views.php:752
+msgid "Credentials"
+msgstr ""
+
+#: includes/Admin/Views.php:752
+msgid ""
+"Stored encrypted with your site’s salts. They can also be set in wp-"
+"config.php (see Help), which takes precedence."
+msgstr ""
+
+#: includes/Admin/Views.php:755
+msgid "MaxMind account ID"
+msgstr ""
+
+#: includes/Admin/Views.php:756
+msgid "HTTP provider API key"
+msgstr ""
+
+#: includes/Admin/Views.php:756
+msgid "IP2Location download token"
+msgstr ""
+
+#: includes/Admin/Views.php:756
+msgid "MaxMind license key"
+msgstr ""
+
+#: includes/Admin/Views.php:759
+msgid "Set in wp-config.php"
+msgstr ""
+
+#: includes/Admin/Views.php:763 includes/Admin/Views.php:793
+msgid "Remove"
+msgstr ""
+
+#: includes/Admin/Views.php:768
+msgid "GeoIP2 editions need a paid subscription."
+msgstr ""
+
+#: includes/Admin/Views.php:768
+msgid "MaxMind editions to download"
+msgstr ""
+
+#: includes/Admin/Views.php:769
+msgid "IP2Location package code"
+msgstr ""
+
+#: includes/Admin/Views.php:769
+msgid "e.g. DB1LITEBINIPV6 (country, free) or DB3LITEBINIPV6 (city, free)."
+msgstr ""
+
+#: includes/Admin/Views.php:771
+msgid "Save credentials"
+msgstr ""
+
+#: includes/Admin/Views.php:773
+msgid "Installed databases"
+msgstr ""
+
+#. translators: %s: directory
+#: includes/Admin/Views.php:775
+#, php-format
+msgid "Stored outside the web-served uploads folder in %s."
+msgstr ""
+
+#: includes/Admin/Views.php:777
+msgid ""
+"The data directory may be reachable over HTTP (your server "
+"ignores .htaccess). Define CUSTOMGEOBLOCK_DATA_DIR outside the web root or "
+"deny access in your server configuration."
+msgstr ""
+
+#: includes/Admin/Views.php:779
+msgid "Build / age"
+msgstr ""
+
+#: includes/Admin/Views.php:779
+msgid "File"
+msgstr ""
+
+#: includes/Admin/Views.php:779
+msgid "Last update"
+msgstr ""
+
+#: includes/Admin/Views.php:779
+msgid "Size"
+msgstr ""
+
+#: includes/Admin/Views.php:779 includes/Frontend/SelectorWidget.php:50
+msgid "Type"
+msgstr ""
+
+#: includes/Admin/Views.php:782
+msgid "No databases installed."
+msgstr ""
+
+#. translators: %d: days
+#: includes/Admin/Views.php:788
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/Views.php:788
+msgid "outdated"
+msgstr ""
+
+#: includes/Admin/Views.php:789 includes/Admin/Views.php:802
+msgid "failed"
+msgstr ""
+
+#: includes/Admin/Views.php:789 includes/Admin/Views.php:802
+msgid "ok"
+msgstr ""
+
+#: includes/Admin/Views.php:791
+msgid "Roll back"
+msgstr ""
+
+#: includes/Admin/Views.php:793
+msgid "Remove this database?"
+msgstr ""
+
+#: includes/Admin/Views.php:796
+msgid "Download now"
+msgstr ""
+
+#: includes/Admin/Views.php:797
+msgid "Update all configured sources"
+msgstr ""
+
+#: includes/Admin/Views.php:798
+msgid ""
+"MaxMind needs an account ID and license key (free GeoLite2 account). "
+"IP2Location needs a download token (free LITE account). Downloads are "
+"verified (SHA-256 for MaxMind) and validated before they replace the current "
+"file."
+msgstr ""
+
+#: includes/Admin/Views.php:805
+msgid "Manual upload"
+msgstr ""
+
+#. translators: %s: max size
+#: includes/Admin/Views.php:808
+#, php-format
+msgid ""
+".mmdb, IP2Location .BIN, or the vendor’s .tar.gz / .zip. Maximum upload "
+"size: %s. For larger files, copy them to the data directory via SFTP."
+msgstr ""
+
+#: includes/Admin/Views.php:809
+msgid "Upload and validate"
+msgstr ""
+
+#. translators: %s: link
+#: includes/Admin/Views.php:828
+#, php-format
+msgid ""
+"Visitor logging is off. <a href=\"%s\">Enable it in Settings</a>. Aggregate "
+"statistics can be enabled separately."
+msgstr ""
+
+#: includes/Admin/Views.php:831
+msgid "From"
+msgstr ""
+
+#: includes/Admin/Views.php:831
+msgid "Rule ID"
+msgstr ""
+
+#: includes/Admin/Views.php:831
+msgid "To"
+msgstr ""
+
+#: includes/Admin/Views.php:834
+msgid "All"
+msgstr ""
+
+#: includes/Admin/Views.php:838
+msgid "Filter"
+msgstr ""
+
+#: includes/Admin/Views.php:841
+msgid "Destination"
+msgstr ""
+
+#: includes/Admin/Views.php:841
+msgid "Path"
+msgstr ""
+
+#: includes/Admin/Views.php:841 includes/Admin/Views.php:935
+msgid "Time"
+msgstr ""
+
+#: includes/Admin/Views.php:846
+msgid "No log entries."
+msgstr ""
+
+#: includes/Admin/Views.php:854
+msgid "Export CSV"
+msgstr ""
+
+#: includes/Admin/Views.php:854
+msgid "Export JSON"
+msgstr ""
+
+#: includes/Admin/Views.php:861
+msgid "Delete all logs"
+msgstr ""
+
+#: includes/Admin/Views.php:861
+msgid "Delete all visitor logs?"
+msgstr ""
+
+#: includes/Admin/Views.php:862
+msgid "Delete all logs and statistics?"
+msgstr ""
+
+#: includes/Admin/Views.php:862
+msgid "Delete logs and statistics"
+msgstr ""
+
+#: includes/Admin/Views.php:866
+msgid "Statistics (30 days)"
+msgstr ""
+
+#: includes/Admin/Views.php:867
+msgid "Primary languages"
+msgstr ""
+
+#: includes/Admin/Views.php:867
+msgid "Proxy"
+msgstr ""
+
+#: includes/Admin/Views.php:889
+msgid "China, Simplified Chinese"
+msgstr ""
+
+#: includes/Admin/Views.php:890
+msgid "US, Chinese browser"
+msgstr ""
+
+#: includes/Admin/Views.php:891
+msgid "Taiwan, Traditional Chinese"
+msgstr ""
+
+#: includes/Admin/Views.php:892
+msgid "China via VPN (US exit)"
+msgstr ""
+
+#: includes/Admin/Views.php:893
+msgid "Googlebot (US, English)"
+msgstr ""
+
+#: includes/Admin/Views.php:895
+msgid "Tor exit"
+msgstr ""
+
+#: includes/Admin/Views.php:896
+msgid "Germany, German"
+msgstr ""
+
+#: includes/Admin/Views.php:898
+msgid ""
+"Test how rules treat a hypothetical visitor. Nothing is logged, no cookies "
+"are set and no rules change. Detection values you enter override what the IP "
+"lookup returns."
+msgstr ""
+
+#: includes/Admin/Views.php:899
+msgid "Presets:"
+msgstr ""
+
+#: includes/Admin/Views.php:914
+msgid "Requested URL"
+msgstr ""
+
+#: includes/Admin/Views.php:916
+msgid "— From IP lookup / unknown —"
+msgstr ""
+
+#: includes/Admin/Views.php:917
+msgid "Region (ISO 3166-2)"
+msgstr ""
+
+#: includes/Admin/Views.php:918 includes/Conditions/ConditionRegistry.php:61
+msgid "City"
+msgstr ""
+
+#: includes/Admin/Views.php:921
+msgid "not detected"
+msgstr ""
+
+#: includes/Admin/Views.php:921
+msgid "— From detection —"
+msgstr ""
+
+#: includes/Admin/Views.php:922
+msgid "Datacenter"
+msgstr ""
+
+#: includes/Admin/Views.php:925
+msgid "Logged out"
+msgstr ""
+
+#: includes/Admin/Views.php:929
+msgid "User"
+msgstr ""
+
+#: includes/Admin/Views.php:930
+msgid "First visit"
+msgstr ""
+
+#: includes/Admin/Views.php:930
+msgid "Returning"
+msgstr ""
+
+#: includes/Admin/Views.php:930
+msgid "Visitor"
+msgstr ""
+
+#: includes/Admin/Views.php:931
+msgid "Already seen"
+msgstr ""
+
+#: includes/Admin/Views.php:931
+msgid "Not seen yet"
+msgstr ""
+
+#: includes/Admin/Views.php:932
+msgid "Language chosen by visitor"
+msgstr ""
+
+#: includes/Admin/Views.php:933
+msgid "Region chosen by visitor"
+msgstr ""
+
+#: includes/Admin/Views.php:934 includes/Conditions/ConditionRegistry.php:85
+msgid "Date"
+msgstr ""
+
+#: includes/Admin/Views.php:936
+msgid "Run simulation"
+msgstr ""
+
+#: includes/Admin/Views.php:943 includes/Admin/Views.php:987
+msgid "Result"
+msgstr ""
+
+#: includes/Admin/Views.php:943
+msgid "Simulation result"
+msgstr ""
+
+#: includes/Admin/Views.php:945
+msgid ""
+"This URL is always excluded from CustomGeoBlock (admin, login, REST, "
+"sitemaps, robots.txt…). Real requests to it are never affected."
+msgstr ""
+
+#: includes/Admin/Views.php:948
+msgid "Decision"
+msgstr ""
+
+#: includes/Admin/Views.php:949
+msgid "Why"
+msgstr ""
+
+#: includes/Admin/Views.php:950
+msgid "HTTP response"
+msgstr ""
+
+#: includes/Admin/Views.php:951
+msgid "Robots on this URL"
+msgstr ""
+
+#: includes/Admin/Views.php:953
+msgid "Canonical"
+msgstr ""
+
+#: includes/Admin/Views.php:956
+msgid "Sitemap (this URL)"
+msgstr ""
+
+#: includes/Admin/Views.php:959
+msgid "Destination page"
+msgstr ""
+
+#: includes/Admin/Views.php:959
+msgid "robots:"
+msgstr ""
+
+#: includes/Admin/Views.php:959
+msgid "sitemap:"
+msgstr ""
+
+#: includes/Admin/Views.php:962
+msgid "Notices"
+msgstr ""
+
+#: includes/Admin/Views.php:967
+msgid "Detected visitor attributes"
+msgstr ""
+
+#: includes/Admin/Views.php:987
+msgid "Reason"
+msgstr ""
+
+#: includes/Admin/Views.php:987
+msgid "Rule trace"
+msgstr ""
+
+#: includes/Admin/Views.php:989
+msgid "No rules were evaluated."
+msgstr ""
+
+#: includes/Admin/Views.php:1006
+msgid "Import preview"
+msgstr ""
+
+#: includes/Admin/Views.php:1015
+msgid ""
+"Keep imported rules enabled, keep restrictions on and import blocklists (not "
+"recommended until you have reviewed them)"
+msgstr ""
+
+#: includes/Admin/Views.php:1016
+msgid "Apply import"
+msgstr ""
+
+#: includes/Admin/Views.php:1019
+msgid "Export"
+msgstr ""
+
+#: includes/Admin/Views.php:1019
+msgid ""
+"Versioned JSON. Credentials and environment-specific values are never "
+"exported."
+msgstr ""
+
+#: includes/Admin/Views.php:1021
+msgid "Custom page & SEO settings"
+msgstr ""
+
+#: includes/Admin/Views.php:1021
+msgid "IP allowlist & blocklist"
+msgstr ""
+
+#: includes/Admin/Views.php:1021
+msgid "Settings & restrictions"
+msgstr ""
+
+#: includes/Admin/Views.php:1024
+msgid "Download export"
+msgstr ""
+
+#: includes/Admin/Views.php:1025
+msgid ""
+"You will see a preview first. By default imported rules are disabled, "
+"restrictions are switched off and blocklists are skipped, so an import "
+"cannot lock anyone out. Pages are matched by path or slug."
+msgstr ""
+
+#: includes/Admin/Views.php:1027
+msgid "Merge with current configuration"
+msgstr ""
+
+#: includes/Admin/Views.php:1027
+msgid "Replace current configuration"
+msgstr ""
+
+#: includes/Admin/Views.php:1028
+msgid "Preview import"
+msgstr ""
+
+#: includes/Admin/Views.php:1029
+msgid ""
+"A backup is taken automatically before every import, restore and WP-CLI "
+"reset (last 5 kept)."
+msgstr ""
+
+#: includes/Admin/Views.php:1029
+msgid "Backups"
+msgstr ""
+
+#: includes/Admin/Views.php:1033
+msgid "No backups yet."
+msgstr ""
+
+#. translators: %d: rules
+#: includes/Admin/Views.php:1037
+#, php-format
+msgid "%d rule"
+msgid_plural "%d rules"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/Views.php:1038
+msgid "Replace the current configuration with this backup?"
+msgstr ""
+
+#: includes/Admin/Views.php:1038
+msgid "Restore"
+msgstr ""
+
+#: includes/Admin/Views.php:1055
+msgid "General"
+msgstr ""
+
+#: includes/Admin/Views.php:1056
+msgid ""
+"Logged-in users with these roles are never blocked or shown maintenance "
+"pages. Content rules (redirects, pages, notices) still apply so you can "
+"preview them."
+msgstr ""
+
+#: includes/Admin/Views.php:1056
+msgid "Roles that bypass restrictions"
+msgstr ""
+
+#: includes/Admin/Views.php:1057
+msgid "Visitor choices override detection"
+msgstr ""
+
+#: includes/Admin/Views.php:1057
+msgid ""
+"When a visitor picks a language or region with the selector (or chooses "
+"\"original site\"), content rules marked \"respect visitor choice\" follow "
+"that choice."
+msgstr ""
+
+#: includes/Admin/Views.php:1058
+msgid "Remember visitor choice (days)"
+msgstr ""
+
+#: includes/Admin/Views.php:1059
+msgid "Return bar after welcome redirect"
+msgstr ""
+
+#: includes/Admin/Views.php:1059
+msgid "Shows a \"Continue to the page you requested\" bar on the welcome page."
+msgstr ""
+
+#: includes/Admin/Views.php:1060
+msgid ""
+"Cart, checkout, account and payment callbacks are never redirected or "
+"replaced."
+msgstr ""
+
+#: includes/Admin/Views.php:1060
+msgid "Protect WooCommerce checkout"
+msgstr ""
+
+#: includes/Admin/Views.php:1061
+msgid "Additional protected paths"
+msgstr ""
+
+#: includes/Admin/Views.php:1061
+msgid "Paths never touched by rules, one per line (prefix match)."
+msgstr ""
+
+#: includes/Admin/Views.php:1062
+msgid "Allowed external redirect hosts"
+msgstr ""
+
+#: includes/Admin/Views.php:1062
+msgid "Rules can redirect only to this site or to these hosts."
+msgstr ""
+
+#: includes/Admin/Views.php:1063
+msgid "Visitor IP address"
+msgstr ""
+
+#: includes/Admin/Views.php:1064
+msgid "Behind Cloudflare"
+msgstr ""
+
+#: includes/Admin/Views.php:1064
+msgid ""
+"Trust CF-Connecting-IP and CF-IPCountry from Cloudflare’s published IP "
+"ranges only."
+msgstr ""
+
+#: includes/Admin/Views.php:1065
+msgid ""
+"Forwarding headers are only read when the connection comes from one of these "
+"addresses or ranges."
+msgstr ""
+
+#: includes/Admin/Views.php:1065
+msgid "Trusted proxies"
+msgstr ""
+
+#: includes/Admin/Views.php:1066
+msgid "Forwarding header"
+msgstr ""
+
+#: includes/Admin/Views.php:1068
+msgid "Automatic: no-store only for visitor-dependent responses"
+msgstr ""
+
+#: includes/Admin/Views.php:1068
+msgid ""
+"Full-page caches that answer before WordPress runs (Cloudflare APO / cache-"
+"everything, Varnish, Nginx FastCGI cache, some host caches) need bypass "
+"rules; see docs/caching.md."
+msgstr ""
+
+#: includes/Admin/Views.php:1068
+msgid "Off: I handle cache variation myself"
+msgstr ""
+
+#: includes/Admin/Views.php:1068
+msgid "Strict: no-store on every front-end page while rules are active"
+msgstr ""
+
+#: includes/Admin/Views.php:1069
+msgid "Cloudflare APO bypass header"
+msgstr ""
+
+#: includes/Admin/Views.php:1069
+msgid "Sends cf-edge-cache: no-cache on visitor-dependent responses."
+msgstr ""
+
+#: includes/Admin/Views.php:1070
+msgid "Logging & privacy"
+msgstr ""
+
+#: includes/Admin/Views.php:1071
+msgid "Daily counters only, no personal data."
+msgstr ""
+
+#: includes/Admin/Views.php:1073
+msgid "Greatly increases database writes. Use briefly for troubleshooting."
+msgstr ""
+
+#: includes/Admin/Views.php:1073
+msgid "Log requests without a matching rule"
+msgstr ""
+
+#: includes/Admin/Views.php:1074
+msgid "Anonymised (/24, /48)"
+msgstr ""
+
+#: includes/Admin/Views.php:1074
+msgid "Do not store"
+msgstr ""
+
+#: includes/Admin/Views.php:1074
+msgid "Full address"
+msgstr ""
+
+#: includes/Admin/Views.php:1074
+msgid "IP addresses in logs"
+msgstr ""
+
+#: includes/Admin/Views.php:1075
+msgid "Keep logs (days)"
+msgstr ""
+
+#: includes/Admin/Views.php:1076
+msgid "Maximum log rows"
+msgstr ""
+
+#: includes/Admin/Views.php:1077
+msgid "Uninstall"
+msgstr ""
+
+#: includes/Admin/Views.php:1078
+msgid "Delete all data on uninstall"
+msgstr ""
+
+#: includes/Admin/Views.php:1078
+msgid ""
+"Rules, settings, logs, tables, databases and page meta are removed when the "
+"plugin is deleted. Pages themselves are kept."
+msgstr ""
+
+#: includes/Admin/Views.php:1080
+msgid "Save settings"
+msgstr ""
+
+#: includes/Admin/Views.php:1090
+msgid "Emergency switch"
+msgstr ""
+
+#: includes/Admin/Views.php:1092
+msgid "Enforcement disabled"
+msgstr ""
+
+#: includes/Admin/Views.php:1093
+msgid "Re-enable enforcement"
+msgstr ""
+
+#: includes/Admin/Views.php:1095
+msgid ""
+"Stops all blocking, redirects, pages and notices immediately, without "
+"changing rules."
+msgstr ""
+
+#: includes/Admin/Views.php:1096
+msgid "Disable all CustomGeoBlock enforcement?"
+msgstr ""
+
+#: includes/Admin/Views.php:1096
+msgid "Disable all enforcement"
+msgstr ""
+
+#: includes/Admin/Views.php:1098
+msgid ""
+"Locked out of the front end or need a fallback? Add "
+"define( 'CUSTOMGEOBLOCK_DISABLE_ENFORCEMENT', true ); to wp-config.php, or "
+"run: wp customgeoblock emergency-disable"
+msgstr ""
+
+#: includes/Admin/Views.php:1099
+msgid ""
+"A JSON report for support. IP addresses are anonymised and credentials, URLs "
+"and site identifiers are removed."
+msgstr ""
+
+#: includes/Admin/Views.php:1099
+msgid "Diagnostics report"
+msgstr ""
+
+#: includes/Admin/Views.php:1100
+msgid "Download report"
+msgstr ""
+
+#: includes/Admin/Views.php:1102
+msgid "IP detection"
+msgstr ""
+
+#: includes/Admin/Views.php:1104
+msgid "Request came via Cloudflare"
+msgstr ""
+
+#: includes/Admin/Views.php:1104
+msgid "Resolved visitor IP"
+msgstr ""
+
+#: includes/Admin/Views.php:1104
+msgid "Taken from"
+msgstr ""
+
+#: includes/Admin/Views.php:1104
+msgid "no"
+msgstr ""
+
+#: includes/Admin/Views.php:1104
+msgid "yes"
+msgstr ""
+
+#: includes/Admin/Views.php:1113
+msgid "Environment"
+msgstr ""
+
+#: includes/Admin/Views.php:1118
+msgid "Database"
+msgstr ""
+
+#: includes/Admin/Views.php:1119
+msgid "PHP extensions"
+msgstr ""
+
+#: includes/Admin/Views.php:1129
+msgid "Cache layers"
+msgstr ""
+
+#: includes/Admin/Views.php:1130
+msgid "SEO plugins"
+msgstr ""
+
+#: includes/Admin/Views.php:1131
+msgid "Search engine visibility"
+msgstr ""
+
+#: includes/Admin/Views.php:1131
+msgid "allowed"
+msgstr ""
+
+#: includes/Admin/Views.php:1131
+msgid "discouraged"
+msgstr ""
+
+#: includes/Admin/Views.php:1132
+msgid "Data directory"
+msgstr ""
+
+#: includes/Admin/Views.php:1132
+msgid "may be web-accessible"
+msgstr ""
+
+#: includes/Admin/Views.php:1133
+msgid "IP list entries"
+msgstr ""
+
+#: includes/Admin/Views.php:1135
+msgid "Next database update"
+msgstr ""
+
+#: includes/Admin/Views.php:1136
+msgid "Next log cleanup"
+msgstr ""
+
+#: includes/Admin/Views.php:1154
+msgid "Getting started"
+msgstr ""
+
+#: includes/Admin/Views.php:1155
+msgid ""
+"1. Set up detection (Detection Providers): Cloudflare country header, or a "
+"free MaxMind GeoLite2 / IP2Location LITE database."
+msgstr ""
+
+#: includes/Admin/Views.php:1156
+msgid ""
+"2. Create the destination page (Custom Pages → template), edit and publish "
+"it."
+msgstr ""
+
+#: includes/Admin/Views.php:1157
+msgid ""
+"3. Add a rule, or start from the example library. Examples are added "
+"disabled."
+msgstr ""
+
+#: includes/Admin/Views.php:1158
+msgid "4. Test with the Rule Simulator, then enable the rule."
+msgstr ""
+
+#: includes/Admin/Views.php:1160
+msgid "Chinese visitors"
+msgstr ""
+
+#: includes/Admin/Views.php:1161
+msgid ""
+"Use \"Country is CN OR browser language matches zh-Hans / zh\". Many "
+"visitors from China use VPNs, so the language condition catches them even "
+"when the country is elsewhere."
+msgstr ""
+
+#: includes/Admin/Views.php:1162
+msgid ""
+"zh-CN, zh-SG and zh-Hans are Simplified; zh-TW, zh-HK, zh-MO and zh-Hant are "
+"Traditional. Smart matching treats zh-CN as zh-Hans-CN."
+msgstr ""
+
+#: includes/Admin/Views.php:1163
+msgid ""
+"Redirect with 302 (temporary) to /zh-cn/, and set /zh-cn/ to noindex, follow "
+"and exclude it from sitemaps if it should not appear in search. Your "
+"homepage stays indexable."
+msgstr ""
+
+#: includes/Admin/Views.php:1164
+msgid ""
+"Visitors can switch back with the language selector "
+"([customgeoblock_selector] or the block), which disables the redirect for "
+"them."
+msgstr ""
+
+#: includes/Admin/Views.php:1166
+msgid "Recovery"
+msgstr ""
+
+#: includes/Admin/Views.php:1167
+msgid ""
+"wp-admin and wp-login.php are never blocked, so you can always log in and "
+"disable a rule."
+msgstr ""
+
+#: includes/Admin/Views.php:1168
+msgid "wp-config.php: define( 'CUSTOMGEOBLOCK_DISABLE_ENFORCEMENT', true );"
+msgstr ""
+
+#: includes/Admin/Views.php:1169
+msgid ""
+"WP-CLI: wp customgeoblock emergency-disable, wp customgeoblock disable --"
+"all, wp customgeoblock reset-access"
+msgstr ""
+
+#: includes/Admin/Views.php:1170
+msgid "Last resort: rename wp-content/plugins/customgeoblock via SFTP."
+msgstr ""
+
+#: includes/Admin/Views.php:1172
+msgid "wp-config.php constants"
+msgstr ""
+
+#: includes/Admin/Views.php:1179
+msgid "Limitations"
+msgstr ""
+
+#: includes/Admin/Views.php:1180
+msgid "Geolocation databases are approximate, especially below country level."
+msgstr ""
+
+#: includes/Admin/Views.php:1181
+msgid "VPN detection is never complete; treat it as a signal, not proof."
+msgstr ""
+
+#: includes/Admin/Views.php:1182
+msgid ""
+"Caches that answer before WordPress runs must be configured to bypass or "
+"vary; the plugin cannot control them."
+msgstr ""
+
+#: includes/Admin/Views.php:1183
+msgid ""
+"Rules decide per request in PHP; static files served directly by the web "
+"server are not affected."
+msgstr ""
+
+#: includes/Admin/Views.php:1193
+msgid ""
+"Full documentation is in the docs folder of the plugin repository: getting "
+"started, rules, SEO, caching, providers, privacy, REST API, WP-CLI, "
+"troubleshooting."
+msgstr ""
+
+#: includes/Cache/CacheManager.php:97
+msgid "Honours DONOTCACHEPAGE. Expected compatible."
+msgstr ""
+
+#: includes/Cache/CacheManager.php:100
+msgid ""
+"Receives litespeed_control_set_nocache. If LiteSpeed server-level cache "
+"serves pages without PHP, add a cache vary or exclude the affected URLs."
+msgstr ""
+
+#: includes/Cache/CacheManager.php:103
+msgid ""
+"Honours DONOTCACHEPAGE for page cache (disk: enhanced mode may serve files "
+"before PHP; check the guide)."
+msgstr ""
+
+#: includes/Cache/CacheManager.php:106
+msgid ""
+"Honours DONOTCACHEPAGE. In \"Expert\" (mod_rewrite) mode cached files are "
+"served before PHP; use \"Simple\" mode or exclude affected URLs."
+msgstr ""
+
+#: includes/Cache/CacheManager.php:109
+msgid ""
+"CustomGeoBlock sends \"cf-edge-cache: no-cache\" on visitor-dependent "
+"responses. Verify with the testing procedure."
+msgstr ""
+
+#: includes/Cache/CacheManager.php:112
+msgid ""
+"A page cache drop-in is active. Confirm it honours DONOTCACHEPAGE or Cache-"
+"Control: private."
+msgstr ""
+
+#: includes/Cache/CacheManager.php:115
+msgid ""
+"An HTTP cache sits in front of WordPress. It must not cache responses with "
+"Cache-Control: private, or must vary on the attributes your rules use."
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:59
+msgid "Continent"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:60
+msgid "State / province / region (ISO 3166-2)"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:62
+msgid "Browser language"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:63
+msgid "Primary preferred language"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:64
+msgid "IP address, range or CIDR"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:65
+msgid "VPN classification"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:66
+msgid "Proxy classification"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:67
+msgid "Tor exit node"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:68
+msgid "Hosting / datacenter network"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:69
+msgid "ASN"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:70
+msgid "Network provider (organisation)"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:71
+msgid "Homepage"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:72
+msgid "Requested page"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:73
+msgid "Requested post"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:74
+msgid "Post type"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:75
+msgid "Post category"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:76
+msgid "URL path"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:77
+msgid "Requested URL (with query)"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:78
+msgid "WooCommerce page"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:79
+msgid "Logged in"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:80
+msgid "User role"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:81
+msgid "First-time or returning visitor"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:82
+msgid "Visitor-selected language"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:83
+msgid "Visitor-selected region"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:84
+msgid "Cookie"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:86
+msgid "Time of day"
+msgstr ""
+
+#: includes/Conditions/ConditionRegistry.php:87
+msgid "Day of the week"
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:172
+msgid "The file is empty or incomplete."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:181
+msgid "Unsupported database type."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:203
+msgid "Could not write to the data directory."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:208
+msgid "The copied file failed validation."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:217
+msgid "Could not replace the database file."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:233
+msgid "No previous version is available."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:236
+msgid "The previous version is not valid."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:273
+msgid "Could not read the upload."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:295
+msgid "Upload a .mmdb, .BIN, .tar.gz or .zip file."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:342
+msgid "Not a gzip archive."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:395
+#: includes/Database/DatabaseManager.php:430
+msgid "No database file was found in the archive."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:407
+msgid ""
+"The PHP zip extension is required to read .zip files. Upload the "
+"extracted .BIN file instead."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:411
+msgid ""
+"Not a zip archive (the provider may have returned an error message instead "
+"of a file)."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:464
+msgid "The provider returned an invalid redirect."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/Database/DatabaseManager.php:472
+#, php-format
+msgid ""
+"Download failed with HTTP %d. Check the credentials and download limits."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:487
+msgid "Enter your MaxMind account ID and licence key first."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:490
+msgid "Unknown edition."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:507
+msgid "Checksum verification failed; the existing database was kept."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:529
+msgid "Enter your IP2Location download token first."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:579
+msgid ""
+"The list did not contain valid IP addresses or networks; the existing list "
+"was kept."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:596
+msgid ""
+"The Tor exit list looked incomplete (fewer than 100 entries); the existing "
+"list was kept."
+msgstr ""
+
+#: includes/Database/DatabaseManager.php:646
+msgid "Unexpected Cloudflare range list; kept the existing one."
+msgstr ""
+
+#: includes/Diagnostics/Simulator.php:183
+#: includes/Diagnostics/Simulator.php:247
+msgid "unchanged (WordPress / SEO plugin settings)"
+msgstr ""
+
+#: includes/Diagnostics/Simulator.php:200
+msgid "none on the redirect response"
+msgstr ""
+
+#: includes/Diagnostics/Simulator.php:205
+msgid ""
+"Same-URL replacement: the replacement page’s robots settings are not applied "
+"to this URL."
+msgstr ""
+
+#: includes/Diagnostics/Simulator.php:214
+msgid "Maintenance responses never add noindex to the URL."
+msgstr ""
+
+#: includes/Frontend/ResponseRenderer.php:110
+#: includes/Pages/CustomPages.php:179
+msgid "Access restricted"
+msgstr ""
+
+#: includes/Frontend/ResponseRenderer.php:110
+msgid "Unavailable in your region"
+msgstr ""
+
+#: includes/Frontend/ResponseRenderer.php:111
+msgid "This website is not available to you."
+msgstr ""
+
+#: includes/Frontend/ResponseRenderer.php:147
+msgid "Down for maintenance"
+msgstr ""
+
+#: includes/Frontend/ResponseRenderer.php:148
+msgid "We are performing scheduled maintenance. Please check back soon."
+msgstr ""
+
+#: includes/Frontend/ResponseRenderer.php:164
+#: includes/Frontend/ResponseRenderer.php:314 includes/Frontend/Selector.php:75
+msgid "Continue to website"
+msgstr ""
+
+#: includes/Frontend/ResponseRenderer.php:315
+msgid "Continue"
+msgstr ""
+
+#: includes/Frontend/ResponseRenderer.php:351
+#: includes/Frontend/ResponseRenderer.php:357
+msgid "Notice"
+msgstr ""
+
+#: includes/Frontend/ResponseRenderer.php:362
+msgid "Go"
+msgstr ""
+
+#: includes/Frontend/ResponseRenderer.php:365
+msgid "Dismiss"
+msgstr ""
+
+#: includes/Frontend/Selector.php:125
+msgid "Original website"
+msgstr ""
+
+#: includes/Frontend/Selector.php:130
+msgid "Choose your language"
+msgstr ""
+
+#: includes/Frontend/Selector.php:130
+msgid "Choose your region"
+msgstr ""
+
+#: includes/Frontend/SelectorWidget.php:21
+msgid "CustomGeoBlock language / region selector"
+msgstr ""
+
+#: includes/Frontend/SelectorWidget.php:21
+msgid "Lets visitors choose a language or region version of the site."
+msgstr ""
+
+#: includes/Frontend/SelectorWidget.php:47
+msgid "Languages (comma-separated tags, e.g. en, zh-CN)"
+msgstr ""
+
+#: includes/Frontend/SelectorWidget.php:47
+msgid "Regions (country codes)"
+msgstr ""
+
+#: includes/Frontend/SelectorWidget.php:47
+msgid "Title"
+msgstr ""
+
+#: includes/Frontend/SelectorWidget.php:51
+msgid "Both"
+msgstr ""
+
+#: includes/Frontend/SelectorWidget.php:51
+msgid "Region"
+msgstr ""
+
+#: includes/Frontend/SelectorWidget.php:55
+msgid "Style"
+msgstr ""
+
+#: includes/Frontend/SelectorWidget.php:56
+msgid "Dropdown"
+msgstr ""
+
+#: includes/Frontend/SelectorWidget.php:56
+msgid "Links"
+msgstr ""
+
+#: includes/Geolocation/GeoResolver.php:195
+msgid "Africa"
+msgstr ""
+
+#: includes/Geolocation/GeoResolver.php:196
+msgid "Antarctica"
+msgstr ""
+
+#: includes/Geolocation/GeoResolver.php:197
+msgid "Asia"
+msgstr ""
+
+#: includes/Geolocation/GeoResolver.php:198
+msgid "Europe"
+msgstr ""
+
+#: includes/Geolocation/GeoResolver.php:199
+msgid "North America"
+msgstr ""
+
+#: includes/Geolocation/GeoResolver.php:200
+msgid "Oceania"
+msgstr ""
+
+#: includes/Geolocation/GeoResolver.php:201
+msgid "South America"
+msgstr ""
+
+#: includes/ImportExport/ConfigTransfer.php:132
+msgid "This is not a CustomGeoBlock configuration file."
+msgstr ""
+
+#: includes/ImportExport/ConfigTransfer.php:136
+msgid ""
+"The file was made by a newer CustomGeoBlock version. Update the plugin first."
+msgstr ""
+
+#. translators: %s: page title
+#: includes/ImportExport/ConfigTransfer.php:154
+#, php-format
+msgid ""
+"Page \"%s\" was not found on this site; rules that use it will be imported "
+"disabled."
+msgstr ""
+
+#. translators: %d: number
+#: includes/ImportExport/ConfigTransfer.php:178
+#, php-format
+msgid "%d rules have the same id as existing rules and will overwrite them."
+msgstr ""
+
+#: includes/ImportExport/ConfigTransfer.php:241
+msgid "Before import"
+msgstr ""
+
+#: includes/ImportExport/ConfigTransfer.php:257
+msgid ""
+"Geographic restrictions were imported switched off. Review and enable them "
+"under Geographic Restrictions."
+msgstr ""
+
+#: includes/ImportExport/ConfigTransfer.php:282
+msgid ""
+"IP blocklist entries are skipped in safe mode. Untick \"Import safely\" to "
+"import them."
+msgstr ""
+
+#: includes/Multisite/Network.php:55 includes/Multisite/Network.php:84
+msgid "CustomGeoBlock network defaults"
+msgstr ""
+
+#: includes/Multisite/Network.php:65
+msgid "Trust Cloudflare connecting IP"
+msgstr ""
+
+#: includes/Multisite/Network.php:66
+msgid "Trusted proxies (one per line)"
+msgstr ""
+
+#: includes/Multisite/Network.php:67
+msgid "Cache protection (auto, all, off)"
+msgstr ""
+
+#: includes/Multisite/Network.php:68
+msgid "Enable request logging by default"
+msgstr ""
+
+#: includes/Multisite/Network.php:69
+msgid "IP logging (none, anonymized, full)"
+msgstr ""
+
+#: includes/Multisite/Network.php:70
+msgid "Log retention (days)"
+msgstr ""
+
+#: includes/Multisite/Network.php:72
+msgid "Protect WooCommerce cart/checkout/account"
+msgstr ""
+
+#: includes/Multisite/Network.php:85
+msgid ""
+"Sites inherit these values until a site administrator changes them. Rules, "
+"custom pages, SEO settings, logs and credentials always stay per site."
+msgstr ""
+
+#: includes/Multisite/Network.php:87
+msgid "Saved."
+msgstr ""
+
+#: includes/Multisite/Network.php:114
+msgid "Not allowed."
+msgstr ""
+
+#. translators: %s: invalid IP specification
+#: includes/Network/IpListStore.php:85
+#, php-format
+msgid "Invalid IP address, range or CIDR: %s"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:30
+msgid "Regional landing page"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:31
+msgid "Language-specific page"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:33
+msgid "Access-denied page"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:34
+msgid "VPN information page"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:35
+msgid "Maintenance page"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:36 includes/Pages/CustomPages.php:184
+msgid "Legal notice"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:37
+msgid "General custom page"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:127
+msgid "Global restriction response"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:153
+msgid "Destination page was deleted."
+msgstr ""
+
+#: includes/Pages/CustomPages.php:153
+msgid "No destination page selected."
+msgstr ""
+
+#. translators: %s: post status
+#: includes/Pages/CustomPages.php:156
+#, php-format
+msgid "Destination page is \"%s\", not published."
+msgstr ""
+
+#: includes/Pages/CustomPages.php:178
+msgid "Thanks for visiting. Tell your visitors what this page is for."
+msgstr ""
+
+#: includes/Pages/CustomPages.php:178
+msgid "Welcome"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:178
+msgid "Welcome!"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:179 templates/blocked.php:17
+msgid "Contact us"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:179
+msgid "Explain why access is restricted and how visitors can get help."
+msgstr ""
+
+#: includes/Pages/CustomPages.php:179
+msgid "This content is not available in your region"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:180
+msgid "It looks like you are using a VPN or proxy"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:180
+msgid ""
+"Some features may be unavailable through VPNs. Explain what visitors can do, "
+"for example disconnect the VPN or contact support."
+msgstr ""
+
+#: includes/Pages/CustomPages.php:180
+msgid "Using a VPN?"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:181
+msgid "Scheduled maintenance"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:181
+msgid "This part of the site is under scheduled maintenance."
+msgstr ""
+
+#: includes/Pages/CustomPages.php:181
+msgid "We will be back soon"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:183
+msgid "Add region-specific details such as shipping, pricing or contacts."
+msgstr ""
+
+#: includes/Pages/CustomPages.php:183
+msgid "Information for your region"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:183
+msgid "Regional information"
+msgstr ""
+
+#: includes/Pages/CustomPages.php:184
+msgid "Add the legal information that applies to visitors from this region."
+msgstr ""
+
+#: includes/Pages/CustomPages.php:197
+msgid "Unknown template."
+msgstr ""
+
+#: includes/Plugin.php:132
+msgid "Once a month (CustomGeoBlock)"
+msgstr ""
+
+#: includes/Privacy/Privacy.php:34
+msgid ""
+"CustomGeoBlock suggests the following. Adjust it to match the features you "
+"enabled. This text is not legal advice."
+msgstr ""
+
+#: includes/Privacy/Privacy.php:35
+msgid ""
+"This website uses your IP address and your browser’s language setting to "
+"decide which version of a page to show you or whether access is available in "
+"your region. Location is estimated from your IP address using a database "
+"stored on this server; it is not precise and may be wrong, for example when "
+"you use a VPN."
+msgstr ""
+
+#: includes/Privacy/Privacy.php:36
+msgid ""
+"We may set these first-party cookies: cgb_pref (your chosen language or "
+"region, up to the configured number of days), cgb_w_* (whether you have seen "
+"a welcome page), cgb_n_* (whether you dismissed a notice) and cgb_v (whether "
+"you visited before, only if a rule uses it). They contain no personal data."
+msgstr ""
+
+#: includes/Privacy/Privacy.php:37
+msgid ""
+"If request logging is enabled, we store the time, the page requested, the "
+"estimated country, browser language, network classification and the action "
+"taken. IP addresses are not stored unless the site owner enables anonymised "
+"or full IP logging. Logs are deleted automatically after the configured "
+"retention period."
+msgstr ""
+
+#: includes/Privacy/Privacy.php:38
+msgid ""
+"If the site owner enables an external geolocation or VPN detection service, "
+"your IP address is sent to that service to look up your location or network "
+"type."
+msgstr ""
+
+#: includes/Providers/AsnNetworkProvider.php:30
+msgid "Hosting ASN list"
+msgstr ""
+
+#. translators: %d: number of ASNs
+#: includes/Providers/AsnNetworkProvider.php:78
+#, php-format
+msgid "%d hosting ASN configured. Needs an ASN database (GeoLite2-ASN)."
+msgid_plural ""
+"%d hosting ASNs configured. Needs an ASN database (GeoLite2-ASN)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Providers/AsnNetworkProvider.php:78
+msgid "No hosting ASNs configured."
+msgstr ""
+
+#: includes/Providers/CloudflareGeoProvider.php:29
+msgid "Cloudflare geolocation headers"
+msgstr ""
+
+#: includes/Providers/CloudflareGeoProvider.php:85
+msgid ""
+"Enable \"Trust Cloudflare\" under Settings → Visitor IP if this site is "
+"behind Cloudflare."
+msgstr ""
+
+#: includes/Providers/CloudflareGeoProvider.php:91
+msgid "Used for requests that arrive from Cloudflare addresses."
+msgstr ""
+
+#: includes/Providers/CloudflareGeoProvider.php:98
+msgid ""
+"Part of your Cloudflare plan; no extra licence. Region and city need the "
+"\"Add visitor location headers\" Managed Transform."
+msgstr ""
+
+#: includes/Providers/HeaderNetworkProvider.php:31
+msgid "Request headers (Cloudflare Tor flag, optional proxy-header heuristic)"
+msgstr ""
+
+#: includes/Providers/HeaderNetworkProvider.php:72
+msgid "Evidence from request headers only; never conclusive on its own."
+msgstr ""
+
+#: includes/Providers/HttpJsonGeoProvider.php:29
+msgid "Third-party HTTP JSON service (optional)"
+msgstr ""
+
+#: includes/Providers/HttpJsonGeoProvider.php:152
+#: includes/Providers/HttpJsonNetworkProvider.php:86
+msgid "Not configured (optional)."
+msgstr ""
+
+#. translators: %s: host name
+#: includes/Providers/HttpJsonGeoProvider.php:160
+#, php-format
+msgid ""
+"Configured: visitor IP addresses are sent to %s for lookups not answered by "
+"local providers. Disclose this in your privacy policy."
+msgstr ""
+
+#: includes/Providers/HttpJsonGeoProvider.php:167
+msgid "Governed by the terms of the service you configure."
+msgstr ""
+
+#: includes/Providers/HttpJsonNetworkProvider.php:29
+msgid "Third-party VPN/proxy service (optional, HTTP JSON)"
+msgstr ""
+
+#: includes/Providers/HttpJsonNetworkProvider.php:86
+msgid "Configured: visitor IP addresses are sent to the configured service."
+msgstr ""
+
+#: includes/Providers/Ip2LocationGeoProvider.php:46
+msgid "IP2Location LITE / IP2Location (local BIN)"
+msgstr ""
+
+#: includes/Providers/Ip2LocationGeoProvider.php:124
+msgid "No IP2Location BIN file installed."
+msgstr ""
+
+#: includes/Providers/Ip2LocationGeoProvider.php:135
+#: includes/Providers/MaxMindAnonymousNetworkProvider.php:116
+msgid "Database installed."
+msgstr ""
+
+#: includes/Providers/Ip2LocationGeoProvider.php:135
+msgid "The installed file could not be read."
+msgstr ""
+
+#: includes/Providers/Ip2LocationGeoProvider.php:142
+msgid ""
+"IP2Location LITE is free under CC BY-SA 4.0 and requires the attribution "
+"\"This site or product includes IP2Location LITE data available from https://"
+"lite.ip2location.com\". Downloads need a free account token. Not bundled."
+msgstr ""
+
+#: includes/Providers/IpListNetworkProvider.php:45
+msgid ""
+"IP intelligence lists (Tor exit list, VPN/proxy feeds, your network lists)"
+msgstr ""
+
+#: includes/Providers/IpListNetworkProvider.php:110
+msgid "Lists loaded."
+msgstr ""
+
+#: includes/Providers/IpListNetworkProvider.php:110
+msgid "No lists loaded. Enable the Tor exit list or add VPN/proxy list feeds."
+msgstr ""
+
+#: includes/Providers/MaxMindAnonymousNetworkProvider.php:48
+msgid "MaxMind GeoIP2 Anonymous IP (commercial database, optional)"
+msgstr ""
+
+#: includes/Providers/MaxMindAnonymousNetworkProvider.php:116
+msgid "Not installed (commercial MaxMind product; optional)."
+msgstr ""
+
+#: includes/Providers/MaxMindGeoProvider.php:42
+msgid "MaxMind GeoLite2 / GeoIP2 (local)"
+msgstr ""
+
+#: includes/Providers/MaxMindGeoProvider.php:174
+msgid ""
+"No MaxMind database installed. Add a free GeoLite2 licence key or upload "
+"a .mmdb file."
+msgstr ""
+
+#: includes/Providers/MaxMindGeoProvider.php:186
+msgid ""
+"A database is older than 30 days. The GeoLite2 EULA requires replacing "
+"databases within 30 days of a new release; update it."
+msgstr ""
+
+#: includes/Providers/MaxMindGeoProvider.php:186
+msgid "Databases installed."
+msgstr ""
+
+#: includes/Providers/MaxMindGeoProvider.php:193
+msgid ""
+"GeoLite2 is free with a MaxMind account and licence key under the GeoLite2 "
+"EULA (attribution required; databases must be kept up to date and may not be "
+"redistributed). CustomGeoBlock never bundles them. GeoIP2 databases are "
+"commercial."
+msgstr ""
+
+#: includes/Rest/RestController.php:184 includes/Rest/RestController.php:225
+#: includes/Rules/RuleRepository.php:159
+msgid "Rule not found."
+msgstr ""
+
+#: includes/Rest/RestController.php:308
+msgid "Unknown example."
+msgstr ""
+
+#: includes/Rules/Examples.php:65
+msgid "Chinese visitors → Simplified Chinese landing page"
+msgstr ""
+
+#: includes/Rules/Examples.php:66
+msgid ""
+"Country is China OR browser language is Simplified Chinese (zh-CN, zh-Hans, "
+"zh-SG) or any Chinese. 302 redirect to your /zh-cn/ page. Set that page to "
+"noindex, follow and exclude it from sitemaps under SEO & Indexing."
+msgstr ""
+
+#: includes/Rules/Examples.php:68
+msgid "Chinese Visitor Landing Page"
+msgstr ""
+
+#: includes/Rules/Examples.php:75
+msgid "Traditional Chinese browser language → Traditional Chinese page"
+msgstr ""
+
+#: includes/Rules/Examples.php:76
+msgid ""
+"Primary language zh-Hant (zh-TW, zh-HK, zh-MO). Place it above the "
+"Simplified rule so it wins for Traditional Chinese readers."
+msgstr ""
+
+#: includes/Rules/Examples.php:78
+msgid "Traditional Chinese Page"
+msgstr ""
+
+#: includes/Rules/Examples.php:85
+msgid "Hong Kong, Macau, Taiwan or Singapore → regional page"
+msgstr ""
+
+#: includes/Rules/Examples.php:86
+msgid ""
+"Country-based variant for Chinese-speaking regions. Adjust the destination "
+"per region by duplicating the rule."
+msgstr ""
+
+#: includes/Rules/Examples.php:88
+msgid "Chinese-speaking regions"
+msgstr ""
+
+#: includes/Rules/Examples.php:95
+msgid "Chinese-speaking visitors using a VPN → Chinese page with VPN notice"
+msgstr ""
+
+#: includes/Rules/Examples.php:96
+msgid ""
+"Matches by browser language, so it works even when the VPN exit country is "
+"elsewhere. Needs a VPN data source for the VPN part."
+msgstr ""
+
+#: includes/Rules/Examples.php:98
+msgid "Chinese speakers on VPN"
+msgstr ""
+
+#: includes/Rules/Examples.php:105
+msgid "Ecuador OR Spanish browser language → Spanish welcome page"
+msgstr ""
+
+#: includes/Rules/Examples.php:106
+msgid ""
+"Shows a Spanish welcome page once per session, then lets the visitor "
+"continue."
+msgstr ""
+
+#: includes/Rules/Examples.php:108
+msgid "Spanish welcome"
+msgstr ""
+
+#: includes/Rules/Examples.php:114
+msgid "Germany AND German browser language → German page"
+msgstr ""
+
+#: includes/Rules/Examples.php:115
+msgid ""
+"Both conditions must match. Same-URL replacement keeps the visitor on the "
+"requested URL."
+msgstr ""
+
+#: includes/Rules/Examples.php:117
+msgid "German page"
+msgstr ""
+
+#: includes/Rules/Examples.php:123
+msgid "Known VPN connection → VPN information page"
+msgstr ""
+
+#: includes/Rules/Examples.php:124
+msgid ""
+"Detected (not merely suspected) VPN. VPN detection is probabilistic; never "
+"block on VPN use alone unless you have a strong reason."
+msgstr ""
+
+#: includes/Rules/Examples.php:126
+msgid "VPN information"
+msgstr ""
+
+#: includes/Rules/Examples.php:132
+msgid "Tor exit node → access-denied page"
+msgstr ""
+
+#: includes/Rules/Examples.php:133
+msgid ""
+"Requires the official Tor exit list (VPN & Proxy Detection). Returns HTTP "
+"403."
+msgstr ""
+
+#: includes/Rules/Examples.php:135
+msgid "Tor access denied"
+msgstr ""
+
+#: includes/Rules/Examples.php:137
+msgid "Access through the Tor network is not available for this site."
+msgstr ""
+
+#: includes/Rules/Examples.php:141
+msgid "Configured IP range → block access"
+msgstr ""
+
+#: includes/Rules/Examples.php:142
+msgid ""
+"Replace the documentation range 203.0.113.0/24 with the network to block."
+msgstr ""
+
+#: includes/Rules/Examples.php:144
+msgid "Block IP range"
+msgstr ""
+
+#: includes/Rules/Examples.php:150
+msgid "Trusted office IP → allow access"
+msgstr ""
+
+#: includes/Rules/Examples.php:151
+msgid ""
+"An allow rule placed first stops evaluation, so later block or maintenance "
+"rules do not apply to this address. For a global bypass use IP Access "
+"Control → Allowlist."
+msgstr ""
+
+#: includes/Rules/Examples.php:153
+msgid "Office allow"
+msgstr ""
+
+#: includes/Rules/Examples.php:160
+msgid "Japan during scheduled maintenance → Japanese maintenance page"
+msgstr ""
+
+#: includes/Rules/Examples.php:161
+msgid ""
+"HTTP 503 with Retry-After for visitors in Japan only, during the scheduled "
+"window. Everyone else sees the normal site."
+msgstr ""
+
+#: includes/Rules/Examples.php:163
+msgid "Japan maintenance"
+msgstr ""
+
+#: includes/Rules/Examples.php:170
+msgid "Selected European countries → regional information notice"
+msgstr ""
+
+#: includes/Rules/Examples.php:171
+msgid "A non-blocking banner linking to regional information."
+msgstr ""
+
+#: includes/Rules/Examples.php:173
+msgid "European regional notice"
+msgstr ""
+
+#: includes/Rules/Examples.php:175
+msgid "Learn more"
+msgstr ""
+
+#: includes/Rules/Examples.php:175
+msgid "Shipping and pricing information for Europe is available."
+msgstr ""
+
+#: includes/Rules/Examples.php:179
+msgid "First-time visitor from Brazil → Portuguese welcome page"
+msgstr ""
+
+#: includes/Rules/Examples.php:180
+msgid "Uses a first-party cookie to recognise returning visitors."
+msgstr ""
+
+#: includes/Rules/Examples.php:182
+msgid "Brazil first visit"
+msgstr ""
+
+#. translators: %s: rule name
+#: includes/Rules/RuleRepository.php:176
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: includes/Rules/RuleValidator.php:72
+msgid "Untitled rule"
+msgstr ""
+
+#: includes/Rules/RuleValidator.php:332
+msgid "Choose a published WordPress page to display."
+msgstr ""
+
+#: includes/Rules/RuleValidator.php:337
+msgid "Choose a published destination page."
+msgstr ""
+
+#: includes/Rules/RuleValidator.php:340
+msgid ""
+"The redirect URL must be on this site or on a host listed under Settings → "
+"Allowed redirect hosts."
+msgstr ""
+
+#: includes/Rules/RuleValidator.php:345
+msgid "Choose a published welcome page, or use the built-in interstitial."
+msgstr ""
+
+#: includes/Rules/RuleValidator.php:350
+msgid "The selected page is not published."
+msgstr ""
+
+#: includes/Rules/RuleValidator.php:353
+msgid "The expiration date must be after the activation date."
+msgstr ""
+
+#: includes/Rules/RuleValidator.php:369
+msgid ""
+"This rule has no conditions, so it applies to every visitor in its scope."
+msgstr ""
+
+#: includes/Rules/RuleValidator.php:372
+msgid ""
+"Permanent redirects (301/308) are cached by browsers and tell search engines "
+"to replace the original URL. Use 302 for visitor-dependent redirects."
+msgstr ""
+
+#: includes/Rules/RuleValidator.php:377
+msgid ""
+"Same-URL replacement with a noindex page: the replacement page’s robots "
+"settings are NOT applied to the original URL. If the custom page needs its "
+"own indexing, redirect (302) to its dedicated URL instead."
+msgstr ""
+
+#: includes/Rules/RuleValidator.php:381
+msgid "The destination is the homepage."
+msgstr ""
+
+#. translators: %s: rule name
+#: includes/Rules/RuleValidator.php:391
+#, php-format
+msgid ""
+"Unreachable: the earlier rule \"%s\" matches every visitor and stops "
+"evaluation."
+msgstr ""
+
+#. translators: %s: rule name
+#: includes/Rules/RuleValidator.php:396
+#, php-format
+msgid ""
+"Overlap: the earlier rule \"%s\" has identical conditions and scope, so this "
+"rule can only act when that one is suppressed."
+msgstr ""
+
+#: includes/SEO/SeoManager.php:91
+msgid ""
+"This page is your homepage or posts page. Applying noindex would remove your "
+"main site from search results. Tick the confirmation box if you really want "
+"this."
+msgstr ""
+
+#: includes/SEO/SeoManager.php:476
+msgid ""
+"Settings → Reading → \"Discourage search engines\" is on: the whole site is "
+"noindex regardless of page settings."
+msgstr ""
+
+#: includes/SEO/SeoManager.php:484
+msgid ""
+"Yoast SEO has a different index setting for this page. CustomGeoBlock’s "
+"setting is output; consider aligning Yoast to avoid confusion."
+msgstr ""
+
+#: includes/SEO/SeoManager.php:488
+msgid ""
+"Rank Math has a different index setting for this page. CustomGeoBlock’s "
+"setting is output."
+msgstr ""
+
+#: includes/SEO/SeoManager.php:492
+msgid ""
+"SEOPress has a different index setting for this page. CustomGeoBlock’s "
+"setting is output."
+msgstr ""
+
+#: includes/SEO/SeoManager.php:495
+msgid ""
+"A noindex page is set to appear in sitemaps. Search engines treat this as a "
+"mixed signal."
+msgstr ""
+
+#: includes/SEO/SeoManager.php:498
+msgid ""
+"A canonical URL combined with noindex is a mixed signal; usually leave the "
+"canonical empty on noindex pages."
+msgstr ""
+
+#. translators: %s: reason
+#: includes/Security/LockoutGuard.php:47
+#, php-format
+msgid ""
+"Lockout risk: with this configuration YOUR front-end visits (logged in) "
+"would be restricted: %s The dashboard stays reachable."
+msgstr ""
+
+#. translators: %s: reason
+#: includes/Security/LockoutGuard.php:49
+#, php-format
+msgid ""
+"When you are logged out, your front-end visits from this IP would be "
+"restricted: %s"
+msgstr ""
+
+#: includes/Security/LockoutGuard.php:53
+msgid ""
+"No roles bypass restrictions. Consider keeping \"administrator\" in the "
+"bypass list."
+msgstr ""
+
+#. translators: %s: date and time
+#: templates/maintenance.php:21
+#, php-format
+msgid "Expected back: %s"
+msgstr ""
+
+#: assets/js/admin-rules.js:64
+msgid "every visitor"
+msgstr ""
+
+#: assets/js/admin-rules.js:65
+msgid "AND"
+msgstr ""
+
+#: assets/js/admin-rules.js:65
+msgid "OR"
+msgstr ""
+
+#: assets/js/admin-rules.js:71 assets/js/admin-rules.js:73
+#: assets/js/admin-rules.js:352
+msgid "NOT"
+msgstr ""
+
+#: assets/js/admin-rules.js:86
+msgid "(none selected)"
+msgstr ""
+
+#: assets/js/admin-rules.js:95
+msgid "Search rules"
+msgstr ""
+
+#: assets/js/admin-rules.js:95
+msgid "Search rules…"
+msgstr ""
+
+#: assets/js/admin-rules.js:96
+msgid "Add rule with action"
+msgstr ""
+
+#: assets/js/admin-rules.js:96
+msgid "Add rule…"
+msgstr ""
+
+#: assets/js/admin-rules.js:98
+msgid "Rules in evaluation order"
+msgstr ""
+
+#: assets/js/admin-rules.js:103
+msgid "No rules match the search."
+msgstr ""
+
+#: assets/js/admin-rules.js:103
+msgid "No rules yet. Add one above or start from the example library below."
+msgstr ""
+
+#: assets/js/admin-rules.js:111
+#, javascript-format
+msgid "Reorder %s (Alt+Arrow keys)"
+msgstr ""
+
+#: assets/js/admin-rules.js:122
+msgid "example"
+msgstr ""
+
+#: assets/js/admin-rules.js:123
+msgid "If"
+msgstr ""
+
+#: assets/js/admin-rules.js:130
+msgid "Confirm delete"
+msgstr ""
+
+#: assets/js/admin-rules.js:134
+msgid "Edit"
+msgstr ""
+
+#: assets/js/admin-rules.js:136
+msgid "Simulate"
+msgstr ""
+
+#: assets/js/admin-rules.js:153
+msgid "Order saved."
+msgstr ""
+
+#: assets/js/admin-rules.js:190
+msgid "Request failed."
+msgstr ""
+
+#: assets/js/admin-rules.js:243
+msgid "Rule editor"
+msgstr ""
+
+#: assets/js/admin-rules.js:244
+#, javascript-format
+msgid "Edit rule: %s"
+msgstr ""
+
+#: assets/js/admin-rules.js:244
+msgid "New rule"
+msgstr ""
+
+#: assets/js/admin-rules.js:248
+msgid "Name"
+msgstr ""
+
+#: assets/js/admin-rules.js:251
+msgid "Description"
+msgstr ""
+
+#: assets/js/admin-rules.js:253
+msgid "Lower numbers run first."
+msgstr ""
+
+#: assets/js/admin-rules.js:258
+msgid "When (conditions)"
+msgstr ""
+
+#: assets/js/admin-rules.js:259
+msgid ""
+"No geolocation source is configured: country, region, city and ASN are "
+"unknown for every visitor."
+msgstr ""
+
+#: assets/js/admin-rules.js:261
+msgid "Do not match (recommended)"
+msgstr ""
+
+#: assets/js/admin-rules.js:261
+msgid "Match"
+msgstr ""
+
+#: assets/js/admin-rules.js:262
+msgid "When a value is unknown (e.g. no database, private IP)"
+msgstr ""
+
+#: assets/js/admin-rules.js:265
+msgid "Except when (exceptions)"
+msgstr ""
+
+#: assets/js/admin-rules.js:266
+msgid "If the exceptions match, the rule does not apply."
+msgstr ""
+
+#: assets/js/admin-rules.js:270
+msgid "Where (pages and URLs)"
+msgstr ""
+
+#: assets/js/admin-rules.js:271
+msgid ""
+"Empty = every front-end URL. Only request conditions are available here."
+msgstr ""
+
+#: assets/js/admin-rules.js:277
+msgid "Schedule (optional)"
+msgstr ""
+
+#: assets/js/admin-rules.js:280
+msgid "Site time zone"
+msgstr ""
+
+#: assets/js/admin-rules.js:281
+msgid "Start"
+msgstr ""
+
+#: assets/js/admin-rules.js:282
+msgid "End"
+msgstr ""
+
+#: assets/js/admin-rules.js:283
+msgid "Time zone (e.g. Asia/Shanghai)"
+msgstr ""
+
+#: assets/js/admin-rules.js:287
+msgid "Respect the visitor’s language / region choice (content rules only)"
+msgstr ""
+
+#: assets/js/admin-rules.js:290
+msgid "Save rule"
+msgstr ""
+
+#: assets/js/admin-rules.js:291
+msgid "Back to list"
+msgstr ""
+
+#: assets/js/admin-rules.js:305
+msgid "Rule saved."
+msgstr ""
+
+#: assets/js/admin-rules.js:305
+msgid "Saved, but the rule was left disabled because of the errors above."
+msgstr ""
+
+#: assets/js/admin-rules.js:316
+msgid "ALL of these (AND)"
+msgstr ""
+
+#: assets/js/admin-rules.js:316
+msgid "ANY of these (OR)"
+msgstr ""
+
+#: assets/js/admin-rules.js:316
+msgid "Group logic"
+msgstr ""
+
+#: assets/js/admin-rules.js:317
+msgid "NOT (invert group)"
+msgstr ""
+
+#: assets/js/admin-rules.js:332
+msgid "Add condition"
+msgstr ""
+
+#: assets/js/admin-rules.js:333
+msgid "+ Add condition…"
+msgstr ""
+
+#: assets/js/admin-rules.js:334
+msgid "Custom"
+msgstr ""
+
+#: assets/js/admin-rules.js:334
+msgid "Network"
+msgstr ""
+
+#: assets/js/admin-rules.js:334
+msgid "Request"
+msgstr ""
+
+#: assets/js/admin-rules.js:342
+msgid "+ Add nested group"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "contains"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "does not contain"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "does not exist"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "does not match"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "equals"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "exists"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "is"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "is between"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "is not one of"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "is one of"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "matches"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "matches regex"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "matches wildcard"
+msgstr ""
+
+#: assets/js/admin-rules.js:351
+msgid "starts with"
+msgstr ""
+
+#: assets/js/admin-rules.js:354
+msgid "Operator"
+msgstr ""
+
+#: assets/js/admin-rules.js:358
+msgid "Language scope"
+msgstr ""
+
+#: assets/js/admin-rules.js:358
+msgid "any preferred language"
+msgstr ""
+
+#: assets/js/admin-rules.js:358
+msgid "primary language only"
+msgstr ""
+
+#: assets/js/admin-rules.js:359
+msgid "Matching mode"
+msgstr ""
+
+#: assets/js/admin-rules.js:359
+msgid "exact tag"
+msgstr ""
+
+#: assets/js/admin-rules.js:359
+msgid "smart match (zh-CN = zh-Hans)"
+msgstr ""
+
+#: assets/js/admin-rules.js:360
+msgid "Minimum quality (q)"
+msgstr ""
+
+#: assets/js/admin-rules.js:363
+msgid "needs a geolocation source"
+msgstr ""
+
+#: assets/js/admin-rules.js:364
+msgid "needs a VPN / proxy / Tor data source"
+msgstr ""
+
+#: assets/js/admin-rules.js:371 assets/js/admin.js:30
+msgid "Type to filter…"
+msgstr ""
+
+#: assets/js/admin-rules.js:371
+msgid "filter"
+msgstr ""
+
+#: assets/js/admin-rules.js:403
+msgid "One per line or comma-separated"
+msgstr ""
+
+#: assets/js/admin-rules.js:424
+msgid "Friday"
+msgstr ""
+
+#: assets/js/admin-rules.js:424
+msgid "Monday"
+msgstr ""
+
+#: assets/js/admin-rules.js:424
+msgid "Saturday"
+msgstr ""
+
+#: assets/js/admin-rules.js:424
+msgid "Sunday"
+msgstr ""
+
+#: assets/js/admin-rules.js:424
+msgid "Thursday"
+msgstr ""
+
+#: assets/js/admin-rules.js:424
+msgid "Tuesday"
+msgstr ""
+
+#: assets/js/admin-rules.js:424
+msgid "Wednesday"
+msgstr ""
+
+#: assets/js/admin-rules.js:427
+msgid "detected or suspected"
+msgstr ""
+
+#: assets/js/admin-rules.js:431
+msgid "first-time visitor"
+msgstr ""
+
+#: assets/js/admin-rules.js:431
+msgid "returning visitor"
+msgstr ""
+
+#: assets/js/admin-rules.js:435
+msgid "from"
+msgstr ""
+
+#: assets/js/admin-rules.js:436
+msgid "to"
+msgstr ""
+
+#: assets/js/admin-rules.js:442
+msgid "Cookie name"
+msgstr ""
+
+#: assets/js/admin-rules.js:442
+msgid "cookie name"
+msgstr ""
+
+#: assets/js/admin-rules.js:443
+msgid "Cookie value"
+msgstr ""
+
+#: assets/js/admin-rules.js:443
+msgid "value (optional)"
+msgstr ""
+
+#: assets/js/admin-rules.js:447
+msgid "Post IDs"
+msgstr ""
+
+#: assets/js/admin-rules.js:454
+msgid "— Select a page —"
+msgstr ""
+
+#: assets/js/admin-rules.js:472
+msgid "Then (action)"
+msgstr ""
+
+#: assets/js/admin-rules.js:487
+msgid ""
+"Stops evaluation: later rules do not apply to matching visitors. Global "
+"blocklists and restrictions still run first; use the IP allowlist to bypass "
+"those."
+msgstr ""
+
+#: assets/js/admin-rules.js:491
+msgid "Page to show (optional; built-in page otherwise)"
+msgstr ""
+
+#: assets/js/admin-rules.js:492
+msgid "Message (built-in page)"
+msgstr ""
+
+#: assets/js/admin-rules.js:496
+msgid ""
+"The visitor stays on the requested URL; the chosen page’s content is shown "
+"instead. Search engines keep indexing the original URL normally."
+msgstr ""
+
+#: assets/js/admin-rules.js:500
+msgid "A URL or path"
+msgstr ""
+
+#: assets/js/admin-rules.js:500
+msgid "A page on this site"
+msgstr ""
+
+#: assets/js/admin-rules.js:501
+msgid "URL or path"
+msgstr ""
+
+#: assets/js/admin-rules.js:501
+msgid "e.g. /zh-cn/. External hosts must be allowed in Settings."
+msgstr ""
+
+#: assets/js/admin-rules.js:502
+msgid "301 Moved Permanently"
+msgstr ""
+
+#: assets/js/admin-rules.js:502
+msgid "302 Found (temporary, recommended)"
+msgstr ""
+
+#: assets/js/admin-rules.js:502
+msgid "307 Temporary"
+msgstr ""
+
+#: assets/js/admin-rules.js:502
+msgid "308 Permanent"
+msgstr ""
+
+#: assets/js/admin-rules.js:502
+msgid ""
+"Permanent redirects tell search engines to replace the original URL and are "
+"cached by browsers. Use them only if the original URL should disappear for "
+"everyone."
+msgstr ""
+
+#: assets/js/admin-rules.js:502
+msgid "Redirect type"
+msgstr ""
+
+#: assets/js/admin-rules.js:503
+msgid "Keep the query string"
+msgstr ""
+
+#: assets/js/admin-rules.js:504
+msgid "Also redirect POST and other non-GET requests (not recommended)"
+msgstr ""
+
+#: assets/js/admin-rules.js:507
+msgid "Display"
+msgstr ""
+
+#: assets/js/admin-rules.js:507
+msgid "Interstitial (built-in, with Continue button)"
+msgstr ""
+
+#: assets/js/admin-rules.js:507
+msgid "Redirect to welcome page, then return"
+msgstr ""
+
+#: assets/js/admin-rules.js:507
+msgid "Show welcome page at the same URL"
+msgstr ""
+
+#: assets/js/admin-rules.js:509 assets/js/admin-rules.js:518
+#: assets/js/admin-rules.js:528
+msgid "Message"
+msgstr ""
+
+#: assets/js/admin-rules.js:509
+msgid "Show the language / region selector"
+msgstr ""
+
+#: assets/js/admin-rules.js:510
+msgid "Continue button label"
+msgstr ""
+
+#: assets/js/admin-rules.js:511
+msgid "On every visit"
+msgstr ""
+
+#: assets/js/admin-rules.js:511
+msgid "Once every N days"
+msgstr ""
+
+#: assets/js/admin-rules.js:511
+msgid "Once per browser session"
+msgstr ""
+
+#: assets/js/admin-rules.js:511
+msgid "Only once"
+msgstr ""
+
+#: assets/js/admin-rules.js:511
+msgid "Show"
+msgstr ""
+
+#: assets/js/admin-rules.js:512
+msgid "Days"
+msgstr ""
+
+#: assets/js/admin-rules.js:515
+msgid "Responds with HTTP 503 and Retry-After. noindex is never added."
+msgstr ""
+
+#: assets/js/admin-rules.js:516
+msgid "Maintenance page (optional; built-in page otherwise)"
+msgstr ""
+
+#: assets/js/admin-rules.js:519
+msgid "Retry-After (seconds)"
+msgstr ""
+
+#: assets/js/admin-rules.js:520
+msgid "Expected end (optional, sets Retry-After automatically)"
+msgstr ""
+
+#: assets/js/admin-rules.js:521
+msgid "Show a countdown"
+msgstr ""
+
+#: assets/js/admin-rules.js:524
+msgid ""
+"Notices do not stop evaluation: a later rule can still redirect or show a "
+"page."
+msgstr ""
+
+#: assets/js/admin-rules.js:525
+msgid "Banner"
+msgstr ""
+
+#: assets/js/admin-rules.js:525
+msgid "Popup (modal dialog)"
+msgstr ""
+
+#: assets/js/admin-rules.js:526
+msgid "Bottom"
+msgstr ""
+
+#: assets/js/admin-rules.js:526
+msgid "Position"
+msgstr ""
+
+#: assets/js/admin-rules.js:526
+msgid "Top"
+msgstr ""
+
+#: assets/js/admin-rules.js:529
+msgid "Link URL"
+msgstr ""
+
+#: assets/js/admin-rules.js:530
+msgid "Link text"
+msgstr ""
+
+#: assets/js/admin-rules.js:531
+msgid "Visitors can dismiss it"
+msgstr ""
+
+#: assets/js/admin-rules.js:532
+msgid "Remember dismissal (days, 0 = session)"
+msgstr ""
+
+#: assets/js/admin.js:14
+msgid "Click again to confirm."
+msgstr ""
+
+#: assets/js/admin.js:31
+msgid "Filter options"
+msgstr ""
+
+#: assets/js/block-selector.js:15
+msgid "Selector"
+msgstr ""
+
+#: assets/js/block-selector.js:21
+msgid "Languages (e.g. en, zh-CN, es)"
+msgstr ""
+
+#: assets/js/block-selector.js:22
+msgid "Regions (country codes, e.g. US, CN)"
+msgstr ""
+
+#: assets/js/block-selector.js:27
+msgid "Show \"Original website\""
+msgstr ""

@@ -1,0 +1,37 @@
+name: Release (draft)
+
+# Builds the release assets for a version tag and attaches them to a DRAFT
+# GitHub release. Nothing is published until a maintainer publishes the draft.
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: read
+
+jobs:
+  draft:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check tag matches plugin version
+        run: |
+          VERSION=$(sed -n 's/^ \* Version:[[:space:]]*//p' customgeoblock.php | head -1)
+          [ "v$VERSION" = "$GITHUB_REF_NAME" ] || { echo "Tag $GITHUB_REF_NAME does not match plugin version $VERSION"; exit 1; }
+      - name: Build
+        run: bash scripts/build.sh
+      - name: Create draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          NOTES="docs/releases/${GITHUB_REF_NAME}.md"
+          [ -f "$NOTES" ] || NOTES=/dev/null
+          gh release create "$GITHUB_REF_NAME" --draft --verify-tag \
+            --title "CustomGeoBlock $VERSION" --notes-file "$NOTES" \
+            dist/customgeoblock.zip "dist/customgeoblock-$VERSION.zip" dist/SHA256SUMS.txt

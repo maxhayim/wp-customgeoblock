@@ -1,0 +1,60 @@
+# CustomGeoBlock visitor-facing strings — es_ES.
+# NEEDS NATIVE-SPEAKER REVIEW: initial translation by the plugin author's tooling,
+# not yet reviewed by a native speaker. Only visitor-facing strings are included;
+# untranslated admin strings fall back to English.
+msgid ""
+msgstr ""
+"Project-Id-Version: CustomGeoBlock 0.1.0\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: customgeoblock\n"
+"X-Review-Status: needs-native-review\n"
+
+msgid "Access restricted"
+msgstr "Acceso restringido"
+
+msgid "Unavailable in your region"
+msgstr "No disponible en tu región"
+
+msgid "This website is not available to you."
+msgstr "Este sitio web no está disponible para ti."
+
+msgid "Down for maintenance"
+msgstr "En mantenimiento"
+
+msgid "We are performing scheduled maintenance. Please check back soon."
+msgstr "Estamos realizando un mantenimiento programado. Vuelve a intentarlo pronto."
+
+msgid "Continue to website"
+msgstr "Continuar al sitio web"
+
+msgid "Continue"
+msgstr "Continuar"
+
+msgid "Notice"
+msgstr "Aviso"
+
+msgid "Go"
+msgstr "Ir"
+
+msgid "Dismiss"
+msgstr "Cerrar"
+
+msgid "Original website"
+msgstr "Sitio web original"
+
+msgid "Choose your language"
+msgstr "Elige tu idioma"
+
+msgid "Choose your region"
+msgstr "Elige tu región"
+
+msgid "Contact us"
+msgstr "Contáctanos"
+
+#, php-format
+msgid "Expected back: %s"
+msgstr "Disponible de nuevo: %s"

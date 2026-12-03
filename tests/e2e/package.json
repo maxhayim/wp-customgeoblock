@@ -1,0 +1,13 @@
+{
+  "name": "customgeoblock-e2e",
+  "private": true,
+  "description": "End-to-end tests for CustomGeoBlock against WordPress Playground (not shipped in the plugin ZIP).",
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "server": "wp-playground-cli server --mount=../..:/wordpress/wp-content/plugins/customgeoblock --blueprint=blueprint.json --port=9400",
+    "test": "node run.mjs"
+  },
+  "devDependencies": {
+    "@wp-playground/cli": "^3.0.0"
+  }
+}

@@ -1,0 +1,18 @@
+includes:
+	- vendor/szepeviktor/phpstan-wordpress/extension.neon
+parameters:
+	level: 5
+	phpVersion: 70400
+	paths:
+		- customgeoblock.php
+		- uninstall.php
+		- includes
+	scanFiles:
+		- vendor/php-stubs/wp-cli-stubs/wp-cli-stubs.php
+	bootstrapFiles:
+		- tests/phpstan-bootstrap.php
+	treatPhpDocTypesAsCertain: false
+	dynamicConstantNames:
+		- COOKIEPATH
+		- COOKIE_DOMAIN
+		- CUSTOMGEOBLOCK_VERSION

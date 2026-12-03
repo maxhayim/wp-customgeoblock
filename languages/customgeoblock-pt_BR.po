@@ -1,0 +1,60 @@
+# CustomGeoBlock visitor-facing strings — pt_BR.
+# NEEDS NATIVE-SPEAKER REVIEW: initial translation by the plugin author's tooling,
+# not yet reviewed by a native speaker. Only visitor-facing strings are included;
+# untranslated admin strings fall back to English.
+msgid ""
+msgstr ""
+"Project-Id-Version: CustomGeoBlock 0.1.0\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: customgeoblock\n"
+"X-Review-Status: needs-native-review\n"
+
+msgid "Access restricted"
+msgstr "Acesso restrito"
+
+msgid "Unavailable in your region"
+msgstr "Indisponível na sua região"
+
+msgid "This website is not available to you."
+msgstr "Este site não está disponível para você."
+
+msgid "Down for maintenance"
+msgstr "Em manutenção"
+
+msgid "We are performing scheduled maintenance. Please check back soon."
+msgstr "Estamos realizando uma manutenção programada. Volte em breve."
+
+msgid "Continue to website"
+msgstr "Continuar para o site"
+
+msgid "Continue"
+msgstr "Continuar"
+
+msgid "Notice"
+msgstr "Aviso"
+
+msgid "Go"
+msgstr "Ir"
+
+msgid "Dismiss"
+msgstr "Fechar"
+
+msgid "Original website"
+msgstr "Site original"
+
+msgid "Choose your language"
+msgstr "Escolha seu idioma"
+
+msgid "Choose your region"
+msgstr "Escolha sua região"
+
+msgid "Contact us"
+msgstr "Fale conosco"
+
+#, php-format
+msgid "Expected back: %s"
+msgstr "Previsão de retorno: %s"

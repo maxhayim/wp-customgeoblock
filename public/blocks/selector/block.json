@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "customgeoblock/selector",
+	"title": "Language / region selector",
+	"category": "widgets",
+	"icon": "translation",
+	"description": "Let visitors choose a language or regional version (CustomGeoBlock).",
+	"textdomain": "customgeoblock",
+	"keywords": [ "language", "region", "country", "customgeoblock" ],
+	"attributes": {
+		"type": { "type": "string", "default": "language" },
+		"languages": { "type": "string", "default": "" },
+		"regions": { "type": "string", "default": "" },
+		"style": { "type": "string", "default": "list" },
+		"show_original": { "type": "string", "default": "1" }
+	},
+	"supports": { "html": false, "align": true }
+}

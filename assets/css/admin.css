@@ -1,0 +1,85 @@
+/* CustomGeoBlock admin. Uses WordPress admin colours and system fonts only. */
+.cgb-wrap { max-width: 1280px; }
+.cgb-title { display: flex; align-items: center; gap: 10px; }
+.cgb-title img { width: 32px; height: 32px; }
+.cgb-tagline { font-size: 14px; color: #50575e; margin-top: 0; }
+.cgb-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 16px 0; }
+.cgb-card { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 12px 16px; }
+.cgb-card h2, .cgb-card h3 { margin-top: 4px; }
+.cgb-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; }
+.cgb-badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px; line-height: 18px; border: 1px solid transparent; }
+.cgb-badge--good { background: #edfaef; color: #00450c; border-color: #68de7c; }
+.cgb-badge--warn { background: #fcf9e8; color: #614200; border-color: #f0c33c; }
+.cgb-badge--bad { background: #fcf0f1; color: #8a2424; border-color: #f86368; }
+.cgb-badge--info { background: #f0f6fc; color: #0a4b78; border-color: #72aee6; }
+.cgb-badge--muted { background: #f6f7f7; color: #3c434a; border-color: #c3c4c7; }
+.cgb-warn { color: #8a2424; }
+.cgb-dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; }
+.cgb-dl dt { font-weight: 600; }
+.cgb-dl dd { margin: 0; overflow-wrap: anywhere; }
+.cgb-list { margin: 0; }
+.cgb-row-actions form { display: inline-block; margin: 0 4px 4px 0; }
+.cgb-inline-forms form { display: inline-block; margin-right: 6px; }
+.cgb-examples { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.cgb-example { background: #fff; border: 1px solid #dcdcde; padding: 8px 14px 14px; border-radius: 4px; }
+.cgb-example h3 { font-size: 14px; }
+.cgb-starters { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
+.cgb-starters form { margin: 0; }
+.cgb-bars { width: 100%; border-collapse: collapse; }
+.cgb-bars th { text-align: left; font-weight: 400; width: 35%; padding: 2px 8px 2px 0; overflow-wrap: anywhere; }
+.cgb-bars td { padding: 2px 0; }
+.cgb-bars td.num { text-align: right; width: 60px; font-variant-numeric: tabular-nums; }
+.cgb-bar { display: block; height: 10px; background: #2271b1; border-radius: 2px; }
+.cgb-pager { margin: 12px 0; }
+.cgb-filters label, .cgb-search { margin-right: 6px; }
+.cgb-filters { margin: 12px 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.cgb-table-scroll { overflow-x: auto; }
+.cgb-ms { max-width: 520px; }
+.cgb-ms-search { width: 100%; margin-bottom: 4px; }
+.cgb-ms select { width: 100%; }
+.cgb-ms-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.cgb-chip { border: 1px solid #c3c4c7; background: #f6f7f7; border-radius: 12px; padding: 1px 10px; cursor: pointer; font-size: 12px; }
+.cgb-chip:hover, .cgb-chip:focus { border-color: #2271b1; }
+.cgb-armed { background: #b32d2e !important; color: #fff !important; border-color: #b32d2e !important; }
+.cgb-result { background: #fff; border: 1px solid #c3c4c7; padding: 4px 16px 16px; margin-top: 16px; }
+.cgb-presets .button { margin-bottom: 4px; }
+.cgb-wizard { background: #fff; border: 1px solid #c3c4c7; padding: 8px 24px 16px; max-width: 900px; }
+.cgb-meta .cgb-engine { margin-bottom: 6px; }
+.cgb-meta .cgb-engine code { margin-right: 6px; }
+.cgb-move { font-size: 12px; padding: 0 4px; }
+
+/* Rule builder */
+.cgb-app .cgb-nojs { display: none; }
+.cgb-has-app .cgb-nojs { display: none; }
+.cgb-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+.cgb-toolbar input[type=search] { min-width: 220px; }
+.cgb-rules { list-style: none; margin: 0; padding: 0; }
+.cgb-rule { display: grid; grid-template-columns: 28px 64px 1fr auto auto; gap: 10px; align-items: center; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 8px 12px; margin-bottom: 6px; }
+.cgb-rule.is-disabled { opacity: .75; }
+.cgb-rule.is-dragging { outline: 2px dashed #2271b1; }
+.cgb-rule .cgb-handle { cursor: grab; border: 0; background: none; font-size: 16px; color: #50575e; }
+.cgb-rule .cgb-summary { color: #50575e; font-size: 12px; }
+.cgb-rule .cgb-actions button { margin-left: 4px; }
+.cgb-editor { background: #fff; border: 1px solid #c3c4c7; padding: 12px 20px 20px; margin: 12px 0; border-radius: 4px; }
+.cgb-editor fieldset { border: 1px solid #dcdcde; border-radius: 4px; padding: 8px 12px 12px; margin: 12px 0; }
+.cgb-editor legend { font-weight: 600; padding: 0 6px; }
+.cgb-editor label.cgb-field { display: block; margin: 8px 0; }
+.cgb-editor label.cgb-field > span { display: block; font-weight: 600; margin-bottom: 2px; }
+.cgb-group { border-left: 3px solid #2271b1; padding: 6px 0 6px 12px; margin: 6px 0; background: #f6f7f7; }
+.cgb-group.is-not { border-left-color: #b32d2e; }
+.cgb-group .cgb-group { background: #fff; }
+.cgb-group-head { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 4px; }
+.cgb-cond { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-start; padding: 6px 0; border-bottom: 1px dashed #dcdcde; }
+.cgb-cond:last-child { border-bottom: 0; }
+.cgb-cond select, .cgb-cond input { max-width: 100%; }
+.cgb-cond .cgb-ms { min-width: 260px; }
+.cgb-cond .cgb-values-text { min-width: 260px; }
+.cgb-messages .notice { margin: 8px 0; }
+.cgb-msg-ok { color: #00450c; }
+.cgb-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (max-width: 782px) {
+	.cgb-rule { grid-template-columns: 28px 1fr; }
+	.cgb-rule .cgb-actions, .cgb-rule .cgb-state { grid-column: 1 / -1; }
+	.cgb-dl { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

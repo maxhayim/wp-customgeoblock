@@ -1,0 +1,95 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit:
+    name: Unit (PHP ${{ matrix.php }})
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.0', '8.1', '8.2', '8.3', '8.4']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@bf6b4fbd49ca58e4608c9c89fba0b8d90bd2a39f # 2.35.5
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          tools: composer:v2
+      - name: Install dev dependencies
+        run: composer install --no-interaction --no-progress --prefer-dist
+      - name: Fetch MaxMind test databases
+        run: bash scripts/fetch-test-fixtures.sh
+      - name: PHPUnit
+        run: vendor/bin/phpunit -c phpunit.xml.dist
+
+  static:
+    name: Coding standards and static analysis
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@bf6b4fbd49ca58e4608c9c89fba0b8d90bd2a39f # 2.35.5
+        with:
+          php-version: '8.3'
+          coverage: none
+          tools: composer:v2
+      - run: composer install --no-interaction --no-progress --prefer-dist
+      - name: Syntax check on PHP 8.3
+        run: find customgeoblock.php uninstall.php includes templates -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
+      - name: PHPCS (WordPress Coding Standards, PHP 7.4+ compatibility)
+        run: vendor/bin/phpcs -q
+      - name: PHPStan
+        run: vendor/bin/phpstan analyse --no-progress --memory-limit=1G
+      - name: Version consistency
+        run: bash scripts/check-version.sh
+      - name: JavaScript syntax
+        run: for f in assets/js/*.js tests/e2e/run.mjs; do node --check "$f"; done
+
+  e2e:
+    name: End-to-end (WordPress Playground, PHP ${{ matrix.php }})
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.3']
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Install Playground CLI
+        working-directory: tests/e2e
+        run: npm ci --no-audit --no-fund
+      - name: Start WordPress
+        working-directory: tests/e2e
+        run: |
+          ./serve.sh "${{ matrix.php }}" 9400 "$RUNNER_TEMP/stage" > "$RUNNER_TEMP/playground.log" 2>&1 &
+          for i in $(seq 1 240); do
+            grep -q 'Ready!' "$RUNNER_TEMP/playground.log" && break
+            sleep 1
+          done
+          grep -q 'Ready!' "$RUNNER_TEMP/playground.log" || { cat "$RUNNER_TEMP/playground.log"; exit 1; }
+      - name: Run end-to-end tests
+        working-directory: tests/e2e
+        run: node run.mjs
+      - name: Playground log
+        if: failure()
+        run: cat "$RUNNER_TEMP/playground.log"

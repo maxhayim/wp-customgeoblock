@@ -1,0 +1,40 @@
+name: Bug report
+description: Something does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Security problems:** please use the private advisory form instead (see SECURITY.md).
+        Locked out? Add `define( 'CUSTOMGEOBLOCK_DISABLE_ENFORCEMENT', true );` to wp-config.php first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: Rule and simulator output
+      description: Export the relevant rule (Import / Export) or paste the Rule Simulator result. Remove anything private.
+      render: json
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics report
+      description: System Information → Download report. IPs are anonymised and credentials removed; review it before pasting.
+      render: json
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: CustomGeoBlock 0.1.0, WordPress 6.x, PHP 8.3
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: Hosting, CDN and caching
+      placeholder: e.g. Cloudflare (APO on), LiteSpeed Cache, Nginx

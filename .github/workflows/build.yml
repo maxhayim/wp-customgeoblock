@@ -1,0 +1,33 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  zip:
+    name: Plugin ZIP
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Build
+        run: bash scripts/build.sh
+      - name: Check ZIP layout
+        run: |
+          unzip -l dist/customgeoblock.zip | awk 'NR>3 {print $4}' | grep -v '^$' | grep -v '^customgeoblock/' && { echo "Files outside customgeoblock/"; exit 1; } || true
+          for f in customgeoblock/customgeoblock.php customgeoblock/readme.txt customgeoblock/LICENSE customgeoblock/uninstall.php; do
+            unzip -l dist/customgeoblock.zip "$f" > /dev/null || { echo "Missing $f"; exit 1; }
+          done
+          if unzip -l dist/customgeoblock.zip | grep -E '\.(mmdb|BIN)$|/tests/|/vendor/|/node_modules/'; then echo "Development files in ZIP"; exit 1; fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: customgeoblock-${{ github.sha }}
+          path: dist/
+          if-no-files-found: error
