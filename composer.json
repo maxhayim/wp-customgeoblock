@@ -32,7 +32,10 @@
             "dealerdirect/phpcodesniffer-composer-installer": true
         },
         "platform-check": false,
-        "sort-packages": true
+        "sort-packages": true,
+        "platform": {
+            "php": "7.4.33"
+        }
     },
     "scripts": {
         "test": "phpunit -c phpunit.xml.dist",
