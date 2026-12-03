@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | PHP | 7.4 | **Verified** — admin smoke test in WordPress; static analysis targets 7.4 |
 | PHP | 8.3 | **Verified** — e2e suite (20 tests) and admin smoke test in WordPress 7.1.5 |
-| PHP | 8.0 – 8.2, 8.4 | Expected (CI matrix configured, not run) |
+| PHP | 8.0 – 8.2, 8.4 | **Verified** for unit tests (GitHub Actions); not run inside WordPress |
 | PHP | 8.6 | **Verified** for unit tests only |
 | WordPress | 7.1.5 (Playground `latest`, 2026-12-03) | **Verified** — activation, admin screens, e2e suite |
 | WordPress | 6.4 – 7.0 | Expected |
