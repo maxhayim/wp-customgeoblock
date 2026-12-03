@@ -29,7 +29,7 @@
 <p>Nothing is active after installation. Example rules — including Chinese-visitor examples — are added disabled, and an administrator can always reach the dashboard.</p>
 
 > [!IMPORTANT]
-> **Release status: 0.1.0 (first release, not yet published).**
+> **Release status: 0.1.0 (first release, 2026-12-03).**
 > Verified so far: unit tests, coding-standard and static-analysis checks, every admin screen on WordPress 7.1.5 under PHP 7.4 and 8.3, and the end-to-end suite (redirects, SEO isolation, sitemaps, protected paths, maintenance 503s, cache headers, header spoofing, emergency switch) on PHP 8.3.
 > Not yet verified: multisite and third-party SEO / cache plugins. Details in [docs/testing/test-results.md](docs/testing/test-results.md).
 > Compatibility with caching and SEO plugins is listed in the [compatibility matrix](docs/compatibility.md), separated into *verified* and *expected*.
