@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/branding/logo.svg" alt="CustomGeoBlock Logo" width="440"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/logo-dark.svg">
+    <img src="assets/branding/logo.svg" alt="CustomGeoBlock" width="520"/>
+  </picture>
 </p>
 
 <p align="center">
