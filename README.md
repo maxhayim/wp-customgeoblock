@@ -25,6 +25,8 @@
 
 <h1>CustomGeoBlock</h1>
 
+<p><strong>Website:</strong> <a href="https://maxhayim.github.io/wp-customgeoblock/">maxhayim.github.io/wp-customgeoblock</a></p>
+
 <p>CustomGeoBlock is a free WordPress plugin that decides, per request, what a visitor sees: the normal page, a custom page for their country or language, a redirect, a welcome page, a maintenance page, a notice, or an access-denied page. Rules combine country, region, continent, browser language, IP ranges, ASN, VPN / proxy / Tor / datacenter classification, the requested URL, the user's role, cookies and time, with AND / OR / NOT and nested groups.</p>
 
 <p>Every custom page keeps its own search-engine settings. You can give a Chinese landing page <code>noindex, follow</code> and keep it out of sitemaps, and your homepage stays exactly as indexable as it was. CustomGeoBlock never adds noindex to a page you did not configure, never sends noindex with a maintenance (503) response, and uses temporary (302) redirects by default.</p>

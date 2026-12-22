@@ -11,6 +11,7 @@
 /tests
 /vendor
 /scripts
+/site
 /dist
 /node_modules
 /composer.json

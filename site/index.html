@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CustomGeoBlock: country and language rules for WordPress</title>
+<meta name="description" content="A free WordPress plugin that shows visitors a page, redirect or notice by country, language, IP or VPN status, without hurting your SEO.">
+<meta property="og:title" content="CustomGeoBlock">
+<meta property="og:description" content="A free WordPress plugin that shows visitors a page, redirect or notice by country, language, IP or VPN status, without hurting your SEO.">
+<meta property="og:url" content="https://maxhayim.github.io/wp-customgeoblock/">
+<meta property="og:image" content="https://maxhayim.github.io/wp-customgeoblock/img/og.png">
+<link rel="canonical" href="https://maxhayim.github.io/wp-customgeoblock/">
+<link rel="icon" href="img/logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<nav><img src="img/logo.svg" width="36" height="36" alt="">CustomGeoBlock<a href="https://github.com/maxhayim/wp-customgeoblock">GitHub</a></nav>
+<div class="hero">
+<h1>Decide what each visitor sees</h1>
+<p class="lead">CustomGeoBlock is a free WordPress plugin. Show a custom page, redirect, notice or block by country, language, IP address, VPN status and more, while your homepage stays as indexable as it was.</p>
+<div class="go">
+  <a class="btn" href="https://github.com/maxhayim/wp-customgeoblock/releases/latest">Download the plugin</a>
+  <a class="btn alt" href="https://github.com/maxhayim/wp-customgeoblock/blob/main/docs/getting-started.md">Getting started</a>
+</div>
+<pre class="rule"><b>If</b>   Country is China
+<b>or</b>   Browser language matches zh-Hans / zh
+<b>then</b> Redirect 302 → /zh-cn/
+
+/zh-cn/  noindex, follow · left out of sitemaps
+/        unchanged, fully indexable</pre>
+</div>
+</div></header>
+<main>
+<section><div class="wrap">
+<h2>Test a rule before anyone meets it</h2>
+<p>Pick a country, language, IP, VPN status, role, date and address. The simulator shows the decision, the HTTP status, what search engines are told, and a trace of every rule.</p><figure><img class="frame" src="img/screenshot-4.png" width="1568" height="739" alt="The rule simulator in the WordPress dashboard" loading=lazy><figcaption>A US visitor with a Chinese browser is redirected to /zh-cn/.</figcaption></figure>
+</div></section>
+<section><div class="wrap">
+<h2>What it does</h2>
+<dl>
+  <dt>Rules you can read</dt><dd>Combine conditions with AND, OR and NOT, in nested groups, with priorities and schedules. It warns you about lockouts and rules that can never run.</dd>
+  <dt>More than blocking</dt><dd>Show a page at the same address, redirect, welcome, put up a notice or a maintenance page, or deny access.</dd>
+  <dt>Location from your choice of source</dt><dd>Cloudflare headers, MaxMind, IP2Location, or your own HTTPS service.</dd>
+  <dt>VPN, proxy and Tor</dt><dd>Each visit is marked detected, suspected, not detected or unknown, and your rules decide what that means.</dd>
+  <dt>SEO kept separate</dt><dd>Each custom page has its own indexing settings. Redirects are temporary (302) unless you say otherwise.</dd>
+  <dt>Hard to lock yourself out</dt><dd>The dashboard and login page are never blocked, and there is an emergency switch.</dd>
+</dl>
+</div></section>
+<section><div class="wrap">
+<h2>Install</h2>
+<ol>
+  <li>Download <code>customgeoblock.zip</code> from the <a href="https://github.com/maxhayim/wp-customgeoblock/releases/latest">latest release</a>.</li>
+  <li>In WordPress, go to Plugins → Add New → Upload Plugin, and activate it. Nothing changes for visitors yet.</li>
+  <li>Open CustomGeoBlock and complete the short setup, then choose a location source under Detection Providers.</li>
+</ol><p>Needs WordPress 6.4 or newer and PHP 7.4 or newer.</p>
+</div></section>
+<section><div class="wrap">
+<h2>Tested so far</h2>
+<p>Version 0.1.0 is the first release. The admin screens were checked on WordPress 7.1.5 with PHP 7.4 and 8.3, and the end-to-end tests on PHP 8.3. Multisite and third-party SEO and cache plugins are <strong>not yet verified</strong>: see the <a href="https://github.com/maxhayim/wp-customgeoblock/blob/main/docs/compatibility.md">compatibility list</a>.</p>
+</div></section>
+</main>
+<footer><div class="wrap">GPL-3.0-or-later. <a href="https://github.com/maxhayim/wp-customgeoblock">Source on GitHub</a> · <a href="https://github.com/maxhayim/wp-customgeoblock/issues">Report a problem</a> · Not affiliated with WordPress.</div></footer>
+
+</body>
+</html>
