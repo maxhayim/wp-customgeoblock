@@ -19,7 +19,7 @@
         "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
         "phpstan/phpstan": "^2.1",
         "szepeviktor/phpstan-wordpress": "^2.0",
-        "php-stubs/wp-cli-stubs": "^2.11"
+        "php-stubs/wp-cli-stubs": "^3.0"
     },
     "autoload-dev": {
         "psr-4": {
